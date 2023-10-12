@@ -1,5 +1,4 @@
-# Lesson 1
-## Printing to screen and getting input from the keyboard
+## Printing to screen
 
 Start by opening [the editor we are using](https://www.online-python.com/) and deleting any code that is already in the top window.
 
