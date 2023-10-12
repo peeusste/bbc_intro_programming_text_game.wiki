@@ -1,0 +1,20 @@
+## Bringing it all together
+
+You can document your code using comments
+
+```
+# this is a comment in my code
+x = 4
+# this is another comment
+```
+
+Bringing it all together we get...
+
+```
+# sequential order of instructions, input & output and variables
+
+myFirstVariable = input('What do you want to do? >')
+
+
+print('You typed - ', myFirstVariable, ' - I don\'t know what to do about that')
+```
