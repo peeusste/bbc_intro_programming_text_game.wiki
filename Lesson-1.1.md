@@ -10,8 +10,6 @@ print('Hello, World!')
 
 Then click on Run
 
-*Now have a go at printing some other messages*
-
 If you need to print an apostrophe '
 
 ```
