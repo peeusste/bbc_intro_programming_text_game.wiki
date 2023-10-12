@@ -1,3 +1,5 @@
+## Lesson 1 - Printing, variables, input and comments
+
 1.1 [Printing to the screen](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.1)
 
 1.2 [Storing values in variables](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.2)
