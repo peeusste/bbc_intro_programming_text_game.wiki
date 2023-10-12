@@ -20,6 +20,7 @@ print('this won\t fail')
 ```
 
 ## Practical exercise
-* Now have a go at printing some other messages
+* Now have a go at printing some other messages. Why not...
 
 * Print your favourite fruit along with a reason why
+* Print out a string that contains an apostrophe
