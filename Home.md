@@ -1,1 +1,1 @@
-1. [Printing to the screen]
+1.1 [Printing to the screen](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.1)
