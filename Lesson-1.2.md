@@ -20,12 +20,12 @@ x = 'fred'
 print(x)
 ```
 
-This won't work because you can't add (arithmetically) an integer to a string
+The following won't work because you can't add (arithmetically) an integer to a string
 ```python
 x = 4
 print(x)
 y = 'fred'
-print(x+y)
+print(x+y) # This will give an error if you try and run it
 ```
 
 
