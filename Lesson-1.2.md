@@ -11,7 +11,9 @@ print(y)
 
 Variables can be of different **types** e.g. x = 5 is an integer and y = "fred" is a string
 
-You can change the value of variables (and the type)
+You can use 'single quotes' or "double quotes" to denote strings. It's best practice to always use one or the other
+
+You can change the value of variables (and the type).
 
 ```python
 x = 4
