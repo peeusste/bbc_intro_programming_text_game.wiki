@@ -2,7 +2,7 @@
 
 Variables are ways of storing data or information
 
-```
+```python
 x = 5
 y = "fred"
 print(x)
