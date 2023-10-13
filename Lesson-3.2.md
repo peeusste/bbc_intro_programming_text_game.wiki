@@ -13,13 +13,12 @@ You can have multiple comparisons in one statement.
 
 ```python
 
-while True:
-    user_input = input('What do you want to do >')
+user_input = input('What do you want to do >')
 
-    if user_input == 'go' or user_input == 'move':
-        print('you move forwards')
+if user_input == 'go' or user_input == 'move':
+    print('you move forwards')
 
-    else:
-        print('I don\'t know what to do')
+else:
+    print('I don\'t know what to do')
 
 ```
