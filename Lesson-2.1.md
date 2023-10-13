@@ -8,8 +8,8 @@ We will be looking at a ```while``` loop.
 
 ```python
 x = 1
-while x = 1: # Any following statements will be executed as long the condition (x=1) is TRUE ie the loop will be infinite
-   print(x)
+while x = 1: # Any following statements will be executed as long the condition (x=1) is TRUE
+   print(x) 
 ```
 Which is the same as
 
