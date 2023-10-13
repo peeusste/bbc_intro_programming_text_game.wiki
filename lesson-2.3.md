@@ -21,4 +21,4 @@ while True:
 
 
 ---
-*You will need to SAVE this file at the end as code1.py*
+*You will need to SAVE this file at the end as code2.py*
