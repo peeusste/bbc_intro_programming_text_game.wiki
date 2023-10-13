@@ -19,3 +19,20 @@ while True:
    print(x)
 ```
 It is common to use loops with a counter value, so that the body of the loop is executed a certain number of times
+
+This snippet of code prints out every other number between 5 and 15
+```python
+i = 5
+while i < 15:
+  print(i)
+  i = i + 2
+```
+
+Loops become really powerful when they are controlled by external factors such as user input
+```python
+stopValue=int(input("How many numbers shall I print"))
+i = 0
+while i < stopValue:
+  print("Number:",i)
+  i +=1 
+```
