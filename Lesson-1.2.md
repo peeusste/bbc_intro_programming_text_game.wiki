@@ -22,7 +22,7 @@ print(x)
 
 Variable names are case sensitive
 
-```
+```python
 a = 4
 A = "lilly"
 print(a)
@@ -31,7 +31,7 @@ print(A)
 
 You can increase (increment) variables by an amount
 
-```
+```python
 x = 1
 print(x)
 x = x + 1
@@ -40,7 +40,7 @@ print(x)
 
 You can print text and variables together
 
-```
+```python
 x = 54
 print('Simon is', x, 'years old')
 ```
