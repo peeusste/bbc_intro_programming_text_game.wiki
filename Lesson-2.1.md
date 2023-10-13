@@ -34,5 +34,9 @@ stopValue=int(input("How many numbers shall I print"))
 i = 0
 while i < stopValue:
   print("Number:",i)
-  i +=1 
+  i +=1 # Note the shorthand way of writing i = i + 1
 ```
+
+## Practical exercise
+* Create a countdown timer that counts down from a specified number entered by the user until it reaches zero
+* Use appropriate messaging, like at a rocket launching!
