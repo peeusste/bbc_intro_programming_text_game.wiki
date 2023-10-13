@@ -53,5 +53,5 @@ personsName="Simon"
 print(personsName, 'is', age, 'years old')
 ```
 # Practical exercise
-* Create two variables for two people's name and two for their age. 
+* Create two variables for two people's names and two for their ages. 
 * Print out their names, ages and combined age
