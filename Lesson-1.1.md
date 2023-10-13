@@ -4,7 +4,7 @@ Start by opening [the editor we are using](https://www.online-python.com/) and d
 
 Let's start by printing a simple message to the screen, type in the following:
 
-```
+```python
 print('Hello, World!')
 ```   
 
