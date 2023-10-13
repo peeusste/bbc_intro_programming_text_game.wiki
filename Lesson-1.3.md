@@ -2,8 +2,8 @@
 
 ```python
 print('Enter your name:')
-x = input()
-print('Hello, ' + x)
+name = input()
+print('Hello, ' + name)
 ```
 
 ## Practical exercise
