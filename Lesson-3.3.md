@@ -11,7 +11,9 @@ We can split a string variable into a list.
 
 ```python
 text = 'this is a sentence'
+
 mylist = text.split(' ')
+
 print(mylist)
 print(mylist[2]
 ```
