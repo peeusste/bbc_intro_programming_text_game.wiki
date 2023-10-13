@@ -1,9 +1,29 @@
 ## Getting input from the keyboard
 
+In this example, name is assigned to whatever text the user inputs. This will always be a string.
 ```python
 print('Enter your name:')
 name = input()
 print('Hello, ' + name)
+```
+
+You can also write this as
+```python
+name = input('Enter your name:')
+print('Hello, ' + name)
+```
+
+To read a number, for example an integer, from the keyboard. You need to convert it to an integer before using it
+```python
+ageString = input('Enter your age:')
+age = int(ageString)
+print('You are', age, "years old!")
+```
+A more compact way if writing this is just to convert the input at the same time as reading
+
+```python
+age = int(input('Enter your age:'))
+print('You are', age, "years old!")
 ```
 
 ## Practical exercise
