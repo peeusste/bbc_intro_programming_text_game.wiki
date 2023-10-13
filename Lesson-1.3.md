@@ -8,6 +8,6 @@ print('Hello, ' + x)
 
 ## Practical exercise
 * Prompt the user to enter  their favourite pizza and favourite topping
-* Print a message using the pizza and topping. For example, saying it's a good choice and it's your favourite too
+* Print a message incorporating the pizza and topping. For example, saying it's a good choice and it's your favourite too
 
 
