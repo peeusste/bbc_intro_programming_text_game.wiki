@@ -11,7 +11,7 @@ print(y)
 
 Variables can be of different **types** e.g. x = 5 is an integer and y = "fred" is a string
 
-You can change the value of variables
+You can change the value of variables (and the type)
 
 ```python
 x = 4
@@ -19,6 +19,15 @@ print(x)
 x = 'fred'
 print(x)
 ```
+
+This won't work because you can't add (arithmetically) an integer to a string
+```python
+x = 4
+print(x)
+y = 'fred'
+print(x+y)
+```
+
 
 Variable names are case sensitive
 
