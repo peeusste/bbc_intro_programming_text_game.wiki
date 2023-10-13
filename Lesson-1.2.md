@@ -58,7 +58,7 @@ It's normally good practice to use descriptive variable names to aid readability
 
 ```python
 age = 54
-personsName="Simon"
+personsName = "Simon"
 print(personsName, 'is', age, 'years old')
 ```
 ## Practical exercise
