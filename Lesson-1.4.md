@@ -22,4 +22,3 @@ print('You typed - ', myFirstVariable, ' - I don\'t know what to do about that')
 
 ---
 *You will need to SAVE this file at the end as code1.py*
----
