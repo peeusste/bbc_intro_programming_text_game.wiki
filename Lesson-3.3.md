@@ -14,6 +14,7 @@ text = 'this is a sentence'
 
 mylist = text.split(' ')
 
+print(text)
 print(mylist)
 print(mylist[2])
 ```
