@@ -1,5 +1,7 @@
 ## Bringing it all together
-Let's bring loops and conditionals together in our developing code game
+Let's bring loops and conditionals together in our developing code game.
+
+*Pay attention to the whitespace, and see what happens if you don't?*
 
 ```python
 # sequential order of instructions, input & output, loops and conditionals
