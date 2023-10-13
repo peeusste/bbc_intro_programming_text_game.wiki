@@ -33,3 +33,9 @@ Here is a list of commons conditions syntax which can be combined with the if st
 * Less than or equal to: a <= b
 * Greater than: a > b
 * Greater than or equal to: a >= b
+
+# Practical exercise
+* Set a predefined password
+* Prompt the user to enter a password 
+* If they enter the wrong password display an error message. If it's correct then display a success message
+
