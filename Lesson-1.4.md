@@ -10,7 +10,7 @@ x = 4
 
 Bringing it all together we get...
 
-```
+```python
 # sequential order of instructions, input & output and variables
 
 myFirstVariable = input('What do you want to do? >')
