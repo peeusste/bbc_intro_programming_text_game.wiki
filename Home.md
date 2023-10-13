@@ -13,6 +13,8 @@
 1.4 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.4)
 </details>
 
+## Lesson 2 - Loops and decisions
+
 <details>
 <summary>Lesson 2</summary>
 
