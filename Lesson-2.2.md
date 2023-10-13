@@ -17,7 +17,7 @@ if car_is_broken:
     print("I am taking the bus!")
 ```
 
-Say we wanted to test if a number was greater than 3, we can test for this using the if statement
+Say we wanted to test if a number was greater than 3, we can also test for this using the if statement
 
 ```python
 x = 5
@@ -25,7 +25,7 @@ if x > 3:
    print("x is a number greater than 3")
 ``` 
 
-Here is a list of commons conditions and their syntax
+Here is a list of commons conditions and their syntax which can be combined with the if statement and anywhere else True or False condition is evaluated
 
 * Equals: a == b
 * Not Equals: a != b
