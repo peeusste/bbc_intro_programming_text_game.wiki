@@ -1,6 +1,6 @@
 ## Getting input from the keyboard
 
-In this example, name is assigned to whatever text the user inputs. This will always be a string.
+In this example, name is assigned whatever text the user inputs. This will always be a string
 ```python
 print('Enter your name:')
 name = input()
@@ -27,7 +27,8 @@ print('You are', age, "years old!")
 ```
 
 ## Practical exercise
-* Prompt the user to enter  their favourite pizza and favourite topping
-* Print a message incorporating the pizza and topping. For example, saying it's a good choice and it's your favourite too
+* Prompt the user to enter their favourite pizza and favourite topping
+* Print a message incorporating the pizza and topping. For example, saying it's a good choice and it's your favourite too (be creative!)
 
-
+Extra exercise
+* Prompt the user to enter three numbers. Then, output the sum of the three numbers
