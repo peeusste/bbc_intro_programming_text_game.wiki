@@ -26,4 +26,5 @@ x = 0
 
 while x < 2:
    print('in my list I have', mylist[x])
+   x = x + 1
 ```
