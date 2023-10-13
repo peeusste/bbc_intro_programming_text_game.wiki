@@ -52,6 +52,6 @@ age = 54
 personsName="Simon"
 print(personsName, 'is', age, 'years old')
 ```
-# Practical exercise
+## Practical exercise
 * Create two variables for two people's names and two for their ages. Assign them some values
 * Print out their names, ages and combined age
