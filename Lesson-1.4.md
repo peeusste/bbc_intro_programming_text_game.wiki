@@ -2,7 +2,7 @@
 
 You can document your code using comments
 
-```
+```python
 # this is a comment in my code
 x = 4
 # this is another comment
