@@ -10,3 +10,10 @@ We can create a list like this...
 mylist = ["apple", "banana", "cherry"]
 print(mylist)
 ```
+Lists have an order and can individual items can be accessed.  
+*Note, the first item has an index of 0*
+
+```python
+mylist = ["apple", "banana", "cherry"]
+print(mylist[1])
+```
