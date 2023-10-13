@@ -24,7 +24,7 @@ We can use a variable and ```while``` loop to step through (or iterate) through 
 mylist = ["apple", "banana", "cherry"]
 x = 0
 
-while x < 2:
+while x < 3:
    print('in my list I have', mylist[x])
    x = x + 1
 ```
