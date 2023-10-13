@@ -9,6 +9,7 @@ We will be looking at a ```while``` loop.
 ```python
 x = 1
 while x = 1:
+
 print(x)
 ```
 
