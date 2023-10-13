@@ -44,3 +44,13 @@ You can print text and variables together
 x = 54
 print('Simon is', x, 'years old')
 ```
+
+It's normally good practice to use descriptive variable names to aid readability of your code
+
+```python
+age = 54
+personsName="Simon"
+print(personsName, 'is', age, 'years old')
+```
+#EXERCISE
+# Create two variables for two people's name and two for their age. Print out their names, ages and combined age
