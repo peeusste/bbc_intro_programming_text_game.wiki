@@ -14,7 +14,7 @@
 
 
 <details>
-<summary>Lesson 2 contents</summary>
+<summary>Lesson 2</summary>
 
 ## Loops and decisions
 
