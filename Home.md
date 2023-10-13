@@ -1,9 +1,8 @@
-
-
 <details>
 <summary>Lesson 1</summary>
 
 ## Printing, variables, input and comments
+
 1.1 [Printing to the screen](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.1)
 
 1.2 [Storing values in variables](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.2)
@@ -13,11 +12,11 @@
 1.4 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.4)
 </details>
 
-## Lesson 2 - Loops and decisions
 
 <details>
 <summary>Lesson 2 contents</summary>
 
+## Loops and decisions
 
 2.1 [Loops](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.1)
 
