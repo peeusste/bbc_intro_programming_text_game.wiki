@@ -13,7 +13,7 @@ Variables can be of different **types** e.g. x = 5 is an integer and y = "fred" 
 
 You can change the value of variables
 
-```
+```python
 x = 4
 print(x)
 x = 'fred'
