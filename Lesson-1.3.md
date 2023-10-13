@@ -17,13 +17,13 @@ To read a number, for example an integer, from the keyboard, you need to convert
 ```python
 ageString = input('Enter your age:')
 age = int(ageString)
-print('You are', age, "years old!")
+print('You are', age, 'years old!')
 ```
 A more compact way if writing this is just to convert the input at the same time as reading
 
 ```python
 age = int(input('Enter your age:'))
-print('You are', age, "years old!")
+print('You are', age, 'years old!')
 ```
 
 ## Practical exercise
