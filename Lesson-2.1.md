@@ -7,7 +7,8 @@ We will be looking at a ```while``` loop.
 ```while``` loops we can execute a set of statements as long as a condition is true.
 
 ```python
-while (x = 1)
+x = 1
+while x = 1:
 print(x)
 ```
 
