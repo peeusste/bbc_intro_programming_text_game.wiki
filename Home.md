@@ -25,3 +25,18 @@
 2.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.3)
 
 </details>
+
+
+<details>
+<summary>Lesson 3</summary>
+
+## Lists, more complex decisions and splitting up text
+
+3.1 [Lists](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.1)
+
+3.2 [More decisions, compound conditionals](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.2)
+
+3.3 [Splitting text](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.3)
+
+3.4 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.4)
+</details>
