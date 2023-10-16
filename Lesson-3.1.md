@@ -50,4 +50,4 @@ print (my_fruits)
 * HINT: Create an empty list to store the ratings in 
 
 **Extra exercise** (no code needed)
-How would you work out what the favourite film was? Can you see any issues and how would you resolve this?
+* How would you work out what the favourite film was? Can you see any issues and how would you resolve this?
