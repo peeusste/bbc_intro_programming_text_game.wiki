@@ -44,7 +44,10 @@ my_fruits.append("strawberry")
 print (my_fruits)
 ```
 ## Practical exercise
-* From a predefined list of films prompt the user with the name of each film and get a rating for the films
+* From a predefined list of films prompt the user with the name of each film and ask for a rating for each film
 * Print out the films and their corresponding ratings
 * The films are "Citizen Kane", "The Matrix", "The Godfather" and "The Shawshank Redemption"
 * HINT: Create an empty list to store the ratings in 
+
+**Extra exercise** (no code needed)
+How would you work out what the favourite film was? Can you see any issues and how would you resolve this?
