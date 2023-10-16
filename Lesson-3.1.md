@@ -43,4 +43,8 @@ my_fruits = ["apple", "banana", "cherry"]
 my_fruits.append("strawberry")
 print (my_fruits)
 ```
-
+## Practical exercise
+* From a predefined list of films prompt the user with the name of each film and get a rating for the films
+* Print out the films and their corresponding ratings
+* The films are "Citizen Kane", "The Matrix", "The Godfather" and "The Shawshank Redemption"
+* HINT: Create an empty list to store the ratings in 
