@@ -16,7 +16,7 @@ Integers are just whole numbers that can be negative, zero or positive eg -6, 0 
 You can even ask Python what the type of a variable is by (not unsurpisingly!) using the type keyword
 
 ```python
-any_string = "fred"
+any_string = "This is a string"
 print(type(any_string))
 ```
 You can use 'single quotes' or "double quotes" to denote strings. 
