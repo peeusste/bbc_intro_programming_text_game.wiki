@@ -49,5 +49,5 @@ print (my_fruits)
 * The films are "Citizen Kane", "The Matrix", "The Godfather" and "The Shawshank Redemption"
 * HINT: Create an empty list to store the ratings in 
 
-**Extra exercise** (no code needed)
+Extra exercise (no code needed)
 * How would you work out what the favourite film was? Can you see any issues and how would you resolve this?
