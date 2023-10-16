@@ -32,7 +32,7 @@ We can use a variable and ```while``` loop to step through (or iterate) through 
 my_fruits = ["apple", "banana", "cherry"]
 x = 0
 
-while x < 3:
+while x < len(my_fruits):
    print('In my list I have', my_fruits [x])
    x = x + 1
 
