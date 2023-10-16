@@ -13,7 +13,7 @@ Variables can be of different **types** e.g. x = 5 is an integer and y = "fred" 
 
 Integers are just whole numbers that can be negative, zero or positive eg -6, 0 or 153
 
-You can even ask Python what the type of a variable is by (not unsurpisingly!) using the type keyword
+You can even ask Python what the type of a variable is by (not unsurpisingly) using the type keyword
 
 ```python
 any_string = "This is a string"
