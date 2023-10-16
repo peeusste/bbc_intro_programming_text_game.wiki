@@ -29,6 +29,9 @@ people = {
         'age': 50
     }
 }
+
+print( people['simon'] ) # print out the whole of the sub-dictionary 'simon'
+print( people['simon'] ['age'] ) # print out just one value of the sub-dictionary 'simon'
 ```
 * 'simon' and 'jim' are names of the sub-dictionaries but are also keys in the outer-dictionaries
 * You need a comma after each of the sub-dictionaries
