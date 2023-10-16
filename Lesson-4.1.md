@@ -15,7 +15,8 @@ myDict = {
     'name': 'Simon',
     'placeOfBirth': 'London',
     'age': 54
-}```
+}
+```
 
 Some things to note about the example above.
 * When we are defining a dictionary we need to use curly braces: {}
