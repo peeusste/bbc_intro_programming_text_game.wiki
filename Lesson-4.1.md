@@ -39,4 +39,6 @@ myDict = {
 
 print( myDict[ 'name'] )
 print( myDict[ 'age'] )
+
+print('My name is', myDict['name'], 'and I was born in', myDict['placeOfBirth'], 'and I am', myDict['age'], 'years old')
 ```
