@@ -10,14 +10,14 @@ We can create a list like this...
 my_fruits = ["apple", "banana", "cherry"]
 print(my_fruits)
 ```
-Lists have an order and can individual items can be accessed by referencing the position of the item using square brackets: `[position]`
+Lists have an order and individual items can be accessed by referencing the position of the item using square brackets: `[position]`
 
 
 ```python
 my_fruits = ["apple", "banana", "cherry"]
 print(my_fruits [1])
 ```
-*Note, the first item has an index of 0*
+*Note, the first item has an index of 0 so in this case `my_fruits [1]` is "banana"*
 
 We can use a variable and ```while``` loop to step through (or iterate) through a list.
 
