@@ -13,13 +13,13 @@ name = input('Enter your name:')
 print('Hello, ' + name)
 ```
 
-To read a number, for example an integer, from the keyboard, you need to convert it to an integer (written as "int" in Python) before using it
+To read a number from the keyboard you need to convert it to an integer (written as "int" in Python) before using it
 ```python
 ageString = input('Enter your age:')
 age = int(ageString)
 print('You are', age, 'years old!')
 ```
-A more compact way if writing this is just to convert the input at the same time as reading
+A more compact way of writing this is just to convert the input at the same time as reading by wrapping int around the input
 
 ```python
 age = int(input('Enter your age:'))
