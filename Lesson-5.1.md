@@ -18,12 +18,12 @@ If we wanted to create a data structure to capture the details of several people
 
 ```python
 people = {
-    'simon' = {
+    'simon': {
         'name': 'Simon',
         'placeOfBirth': 'London',
         'age': 54
     },
-    'jim' = {
+    'jim': {
         'name': 'Jim',
         'placeOfBirth': 'Glasgow',
         'age': 50
@@ -33,8 +33,10 @@ people = {
 print( people['simon'] ) # print out the whole of the sub-dictionary 'simon'
 print( people['simon'] ['age'] ) # print out just one value of the sub-dictionary 'simon'
 ```
-* 'simon' and 'jim' are names of the sub-dictionaries but are also keys in the outer-dictionaries
-* You need a comma after each of the sub-dictionaries
+* 'simon' and 'jim' are names of the nested dictionaries but are also keys in the outer-dictionaries
+* You need a comma after each of the nested dictionaries
+* Nested dictionaries use a colon instead of an equal sign.
 * Whitespace really helps here to help you understand your data
+
 
 This is quite a complex step forward so spend some time understanding this and refer back to the previous lesson on simple dictionaries if you need to.
