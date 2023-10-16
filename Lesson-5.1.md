@@ -18,16 +18,20 @@ If we wanted to create a data structure to capture the details of several people
 
 ```python
 people = {
-    simon = {
+    'simon' = {
         'name': 'Simon',
         'placeOfBirth': 'London',
         'age': 54
     },
-    jim = {
+    'jim' = {
         'name': 'Jim',
         'placeOfBirth': 'Glasgow',
         'age': 50
     }
 }
-
 ```
+* 'simon' and 'jim' are names of the sub-dictionaries but are also keys in the outer-dictionaries
+* You need a comma after each of the sub-dictionaries
+* Whitespace really helps here to help you understand your data
+
+This is quite a complex step forward so spend some time understanding this and refer back to the previous lesson on simple dictionaries if you need to.
