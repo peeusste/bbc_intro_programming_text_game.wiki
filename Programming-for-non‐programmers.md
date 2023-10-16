@@ -20,9 +20,9 @@
 
 ## Loops and decisions
 
-2.1 [Loops](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.1)
+2.1 [Making decisions](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.1)
 
-2.2 [Making decisions](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.2)
+2.2 [Loops](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.2)
 
 2.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.3)
 
