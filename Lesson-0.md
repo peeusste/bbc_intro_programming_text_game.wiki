@@ -36,6 +36,9 @@ Then there will be some examples for you to try on your own.
 
 Finally, we will recap the concepts introduced in the lesson and then add to and build our own Text Adventure Game.  You'll need to make sure you save your progress at the end of every lesson.
 
+### Setting up your screen
+It might help you in this course to spend 5 minutes setting up your screen.  If you are able to use dual screens, then have this wiki open on one and your [online editor](https://www.online-python.com/) on the other.  If you only have one screen, arrange the two windows so you can access them both on one screen.
+
 ### Finally, finally...
 
 If you are unsure now or at any point do ask for help.  We welcome the asking questions at any point and there are folks around to help you if you get stuck.  Try it now and put your hand up and ask the person taking this course, what they had for breakfast...
