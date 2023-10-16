@@ -8,6 +8,8 @@ myList = ['car', 'boat', 'glider']
 
 Now we are going to introduce another data structure to give us even more flexibility in the way we manage our data.  It's called a dictionary.
 
+### Defining or creating a dictionary
+
 The simplest way to think of a dictionary is as a set of key value pairs...
 
 ```python
@@ -24,3 +26,17 @@ Some things to note about the example above.
 * Keys are strings so need quotes too
 * Values can be different types, e.g. strings or integers (age)
 
+### Getting data out of our dictionary.
+
+In the same way we can access individual items in a list by specifying an index we can get a specific value from our dictionary by calling it's key.
+
+```python
+myDict = {
+    'name': 'Simon',
+    'placeOfBirth': 'London',
+    'age': 54
+}
+
+print( myDict[ 'name'] )
+print( myDict[ 'age'] )
+```
