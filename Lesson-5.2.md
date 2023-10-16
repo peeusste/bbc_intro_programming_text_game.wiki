@@ -5,9 +5,13 @@ len()
 ```
 
 ## IndexError: list index out of range - aaagghhhh!
+
+What is happening here?  Can you explain this error?
+
 ```python
 myList = ['apple', 'pear', 'banana']
 print( len( myList ) )
 print(myList[2])
 print(myList[3])
 ```
+Don't forget that even though the list has 3 elements, the first element (apple) has an index of 0.
