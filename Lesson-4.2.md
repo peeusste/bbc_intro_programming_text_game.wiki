@@ -14,7 +14,7 @@ We just need to know how to import the module and then access the functions insi
 
 Another useful module is the random module that lets us generate random numbers.
 
-'''python
+```python
 import random # bring the prewritten random code into our code
 
 print(random.randint(1, 10))
