@@ -19,6 +19,13 @@ print(my_fruits [1])
 ```
 *Note, the first item has an index of 0 so in this case `my_fruits [1]` is "banana"*
 
+If we try to access an element that doesn't exist, we'll get an `IndexError`. For example `my_fruits [3]`
+
+Python has several built-in helper methods that you can use on lists. To find out how long a list is use `len`
+```python
+my_fruits = ["apple", "banana", "cherry"]
+print("Number of items in list:", len(my_fruits))
+```
 We can use a variable and ```while``` loop to step through (or iterate) through a list.
 
 ```python
@@ -28,4 +35,5 @@ x = 0
 while x < 3:
    print('In my list I have', my_fruits [x])
    x = x + 1
+
 ```
