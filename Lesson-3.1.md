@@ -21,7 +21,7 @@ print(my_fruits [1])
 
 If we try to access an element that doesn't exist, we'll get an `IndexError`. For example `my_fruits [3]`
 
-Python has several built-in helper methods that you can use on lists. To find out how long a list is use `len`
+Python has several built-in helper methods that you can use on lists. For example, to find out how long a list is use `len`
 ```python
 my_fruits = ["apple", "banana", "cherry"]
 print("Number of items in list:", len(my_fruits))
