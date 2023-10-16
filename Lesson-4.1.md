@@ -25,6 +25,8 @@ Some things to note about the example above.
 * We can have as many key values pairs (key: value) as we like
 * Keys are strings so need quotes too
 * Values can be different types, e.g. strings or integers (age)
+* The order of the key value pairs doesn't matter
+
 
 ### Getting data out of our dictionary.
 
