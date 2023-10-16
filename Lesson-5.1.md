@@ -1,3 +1,33 @@
 ## Dictionary of dictionaries
 
 *Don't Panic!*
+
+This might seem quite complicated at first but once you understand this you'll see how we can now represent a lot of data about the world around us.
+
+We have already seen how we can create a dictionary...
+
+```python
+myDict = {
+    'name': 'Simon',
+    'placeOfBirth': 'London',
+    'age': 54
+}
+```
+
+If we wanted to create a data structure to capture the details of several people we could combine a dictionary of each of them together into a combined dictionary like this...
+
+```python
+people = {
+    simon = {
+        'name': 'Simon',
+        'placeOfBirth': 'London',
+        'age': 54
+    },
+    jim = {
+        'name': 'Jim',
+        'placeOfBirth': 'Glasgow',
+        'age': 50
+    }
+}
+
+```
