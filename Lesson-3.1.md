@@ -7,24 +7,25 @@ In programming there are usually many different ways to represent data.  In Pyth
 We can create a list like this...
 
 ```python
-mylist = ["apple", "banana", "cherry"]
-print(mylist)
+my_fruits = ["apple", "banana", "cherry"]
+print(my_fruits)
 ```
-Lists have an order and can individual items can be accessed.  
-*Note, the first item has an index of 0*
+Lists have an order and can individual items can be accessed by referencing the position of the item using square brackets: `[position]`
+
 
 ```python
-mylist = ["apple", "banana", "cherry"]
-print(mylist[1])
+my_fruits = ["apple", "banana", "cherry"]
+print(my_fruits [1])
 ```
+*Note, the first item has an index of 0*
 
 We can use a variable and ```while``` loop to step through (or iterate) through a list.
 
 ```python
-mylist = ["apple", "banana", "cherry"]
+my_fruits = ["apple", "banana", "cherry"]
 x = 0
 
 while x < 3:
-   print('in my list I have', mylist[x])
+   print('In my list I have', my_fruits [x])
    x = x + 1
 ```
