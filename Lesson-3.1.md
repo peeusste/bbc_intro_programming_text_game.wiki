@@ -35,5 +35,12 @@ x = 0
 while x < len(my_fruits):
    print('In my list I have', my_fruits [x])
    x = x + 1
-
 ```
+
+You can add an item to the end of a list using the `append` method
+```python
+my_fruits = ["apple", "banana", "cherry"]
+my_fruits.append("strawberry")
+print (my_fruits)
+```
+
