@@ -1,3 +1,5 @@
+[Lesson 0 - Set up and getting started](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-0)
+
 <details>
 <summary>Lesson 1</summary>
 
