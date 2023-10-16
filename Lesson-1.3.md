@@ -19,7 +19,7 @@ age_string = input('Enter your age:')
 age = int(age_string)
 print('You are', age, 'years old!')
 ```
-A more compact way of writing this is just to convert the input at the same time as reading by wrapping int around the input
+A more compact way of writing this is just to convert the input at the same time as reading by wrapping `**int **`around the input
 
 ```python
 age = int(input('Enter your age:'))
