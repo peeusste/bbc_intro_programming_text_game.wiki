@@ -7,17 +7,6 @@ We will discuss other programming languages along the way and why you might choo
 
 This course is about giving you a general introduction to programming rather than a specific introduction to Python so we will try to avoid any concepts that are specific or unique to Python.
 
-### A short note about version numbers
-In this course, we'll be using Python 3, as it is the current and future implementation of Python.
-
-You can check the version of Python you are using by opening a text window (windows) or a console (mac) and typing...
-
-```python
-python3 -V
-```
-
-If you get an error, let us know before we get any further.
-
 ### Our programming environment
 
 Like programming languages there are many different editors and programming environments you can choose to use.  We are going to use the following for the start of this course...
@@ -38,6 +27,17 @@ Finally, we will recap the concepts introduced in the lesson and then add to and
 
 ### Setting up your screen
 It might help you in this course to spend 5 minutes setting up your screen.  If you are able to use dual screens, then have this wiki open on one and your [online editor](https://www.online-python.com/) on the other.  If you only have one screen, arrange the two windows so you can access them both on one screen.
+
+### A short note about version numbers
+In this course, we'll be using Python 3, as it is the current and future implementation of Python.
+
+You can check the version of Python you are using by opening a text window (windows) or a console (mac) and typing...
+
+```python
+python3 -V
+```
+
+If you get an error, let us know before we get any further.
 
 ### Finally, finally...
 
