@@ -1,7 +1,7 @@
 ## Making decisions with conditionals
 
 ### Boolean
-A boolean is the simplest data type; it’s either True or False
+A boolean is the simplest data type; it’s either True or False (note the capitalisation)
 
 Booleans can be used when we need to run one part of our code only if a certain condition is met
 
@@ -23,6 +23,14 @@ Say we wanted to test if a number was greater than 3, we can also test for this 
 x = 5
 if x > 3:
    print("x is a number greater than 3")
+``` 
+If we wanted to check if the previous conditions was not true but meets some other condition we can use `elif`
+```python
+x = 3
+if x > 3:
+   print("x is a number greater than 3")
+elif x==3:
+    print("x is equal to 3")
 ``` 
 
 Here is a list of commons conditions which can be combined with the if statement and anywhere else a True or False condition is evaluated
