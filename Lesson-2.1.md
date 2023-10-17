@@ -17,7 +17,7 @@ if car_is_broken:
     print("I am taking the bus!")
 ```
 
-Say we wanted to test if a number was greater than 3, we can also test for this using the if statement
+Say we wanted to test if a number was greater than 3, we can also test for this using the `if` statement
 
 ```python
 x = 5
