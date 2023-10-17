@@ -9,7 +9,9 @@ if x > y then:
     print('x is bigger than y')
 ```
 
-You can have multiple comparisons in one statement.
+You can have multiple comparisons in one statement using a combination of the `or`, `and` or `not` keywords
+
+This example uses `or`
 
 ```python
 
@@ -20,10 +22,8 @@ if user_input == 'go' or user_input == 'move':
 
 else:
     print('I don\'t know what to do')
-
 ```
 ## Practical exercise
-* Following on from the previous exercise about films...
-* Display what the favourite film was (ie the one with the highest rating) and its rating
-* Can you see any issues and how would you resolve this?
-* HINT: what if two films have the same rating?
+* Ask the user about the weather and their preference being indoors
+* Based on those two suggest and activity
+* You can make this as simple or a complicated as you like but start by asking `"Is the weather good today? (yes/no)"` then `"Do you prefer outdoor activities? (yes/no)"`
