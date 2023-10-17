@@ -22,3 +22,8 @@ else:
     print('I don\'t know what to do')
 
 ```
+## Practical exercise
+* Following on from the previous exercise about films...
+* Display what the favourite film was (ie the one with the highest rating) and its rating
+* Can you see any issues and how would you resolve this?
+* HINT: what if two films have the same rating?
