@@ -24,6 +24,6 @@ else:
     print('I don\'t know what to do')
 ```
 ## Practical exercise
-* Ask the user about the weather and their preference being indoors
+* Ask the user about the weather and their preference for indoor activities
 * Based on those two suggest and activity
 * You can make this as simple or a complicated as you like but start by asking `"Is the weather good today? (yes/no)"` then `"Do you prefer outdoor activities? (yes/no)"`
