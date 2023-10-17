@@ -1,7 +1,7 @@
 ## Making decisions with conditionals
 
 ### Boolean
-A boolean is the simplest data type; it’s either True or False (note the capitalisation)
+A boolean is the simplest data type; it’s either `True` or `False` (note the capitalisation)
 
 Booleans can be used when we need to run one part of our code only if a certain condition is met
 
