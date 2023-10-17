@@ -24,13 +24,15 @@ x = 5
 if x > 3:
    print("x is a number greater than 3")
 ``` 
-If we wanted to check if the previous conditions was not true but meets some other condition we can use `elif`
+If we wanted to check if the previous conditions was not true but meets some other condition we can use `elif`. Finally, the `else `keyword catches everything else
 ```python
-x = 3
+# Try x=1 and x=5
+x = 3 
 if x > 3:
    print("x is a number greater than 3")
 elif x==3:
     print("x is equal to 3")
+else: print("x must be less than 3!")
 ``` 
 
 Here is a list of commons conditions which can be combined with the if statement and anywhere else a True or False condition is evaluated
