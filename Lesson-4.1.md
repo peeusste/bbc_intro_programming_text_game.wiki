@@ -49,3 +49,16 @@ my_age = myDict['age']
 
 print('My name is', my_name, 'and I was born in', my_pob, 'and I am', my_age, 'years old')
 ```
+
+It is easy enough to change values
+```python
+myDict['placeOfBirth'] = 'Lisbon'
+print('My new place of birth is', myDict['placeOfBirth'])
+```
+And using the same idea, you can add new value-key pairs
+
+```python
+myDict['workPlace'] = 'Wood Norton'
+print('I work in', myDict['workPlace'])
+```
+
