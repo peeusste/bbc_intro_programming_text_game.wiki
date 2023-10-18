@@ -69,3 +69,8 @@ myDict.pop('workPlace')
 print(myDict)
 print('I work in', myDict['workPlace']) # This will now give an error
 ```
+
+## Practical exercise
+* Create a dictionary for a book that contains key-value pairs for title, author, published_year and genre
+* Create variables for each that stores each value and print out a meaningful phrase using the variables 
+* Change one or more of the values and print out the new phrase
