@@ -25,7 +25,7 @@ people = {
     },
     'sarah': {
         'name': 'Sarah',
-        'placeOfBirth': 'Glasgow',
+        'placeOfBirth': 'Newcastle',
         'age': 32
     }
 }
