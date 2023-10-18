@@ -1,1 +1,1 @@
-
+* method = a type of function. We don't need to worry about the difference here, suffice to say a method is like a function that is tied to a specific piece of code (in this case the `random` module).
