@@ -40,3 +40,9 @@ print( people['simon'] ['age'] ) # print out just one value of the sub-dictionar
 
 
 This is quite a complex step forward so spend some time understanding this and refer back to the previous lesson on simple dictionaries if you need to.
+
+## Practical exercise
+* Create your own Dictionary of dictionaries
+* Create a similar structure to the one above but personalise it. (Try to do it from scratch and build as you go)
+* It could be your friends and family, or characters in your favourite Netflix series
+# Print some of the details to the screem
