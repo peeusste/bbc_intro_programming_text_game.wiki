@@ -49,7 +49,7 @@ my_age = myDict['age']
 
 print('My name is', my_name, 'and I was born in', my_pob, 'and I am', my_age, 'years old')
 ```
-## Changing the contents of our dictionary
+### Changing the contents of our dictionary
 
 It is easy enough to change values
 ```python
