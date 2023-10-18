@@ -45,4 +45,4 @@ This is quite a complex step forward so spend some time understanding this and r
 * Create your own Dictionary of dictionaries
 * Create a similar structure to the one above but personalise it. (Try to do it from scratch and build as you go)
 * It could be your friends and family, or characters in your favourite Netflix series
-# Print some of the details to the screem
+* Print some of the details to the screen
