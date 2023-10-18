@@ -22,6 +22,7 @@ myDict = {
 
 Some things to note about the example above.
 * When we are defining a dictionary we need to use curly braces: {}
+* The key comes first then the value, separated by a colon
 * We can have as many key values pairs (key: value) as we like
 * Keys are strings so need quotes too
 * Values can be different types, e.g. strings or integers (age)
