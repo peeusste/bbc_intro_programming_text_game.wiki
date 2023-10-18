@@ -36,6 +36,15 @@ while i < stopValue:
   print("Number:",i)
   i +=1 # Note the shorthand way of writing i = i + 1
 ```
+Sidenote: You can use the break statement to exit a loop at any time
+```python
+# This program will keep asking the user for input until they type "exit"
+while True:
+    user_input = input("Enter something (type 'exit' to quit): ")
+    if user_input == "exit":
+        break
+    print("You entered:", user_input)
+```
 
 ## Practical exercise
 * Create a countdown timer that counts down from a specified number entered by the user until it reaches zero
