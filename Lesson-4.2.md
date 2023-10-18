@@ -27,3 +27,10 @@ random.randint(start, stop)
 ``` 
 
 * method = a type of function. We don't need to worry about the difference here, suffice to say a method is like a function that is tied to a specific piece of code (in this case the `random` module).
+
+## Practical exercise
+* Create a number guessing game! 
+* The user has a pre-defined number of tries to guess a number between 1 and 10
+* Give the user relevant messaging whilst attempting to guess the number
+* HINT: You may need to use the `break` command to exit the loop
+ 
