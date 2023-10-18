@@ -43,9 +43,9 @@ myDict = {
 print( myDict[ 'name'] )
 print( myDict[ 'age'] )
 
-my_name=myDict['name']
-my_pob=myDict['placeOfBirth']
-my_age=myDict['age']
+my_name = myDict['name']
+my_pob = myDict['placeOfBirth']
+my_age = myDict['age']
 
 print('My name is', my_name, 'and I was born in', my_pob, 'and I am', my_age, 'years old')
 ```
