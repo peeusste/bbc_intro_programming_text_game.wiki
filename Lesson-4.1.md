@@ -25,13 +25,13 @@ Some things to note about the example above.
 * The key comes first then the value, separated by a colon
 * We can have as many key values pairs (key: value) as we like
 * Keys are strings so need quotes too
-* Values can be different types, e.g. strings or integers (age)
+* Values can be different types, e.g. strings or integers (like age in the example)
 * The order of the key value pairs doesn't matter
 
 
-### Getting data out of our dictionary.
+### Getting data out of our dictionary
 
-In the same way we can access individual items in a list by specifying an index we can get a specific value from our dictionary by calling it's key.
+In the same way we can access individual items in a list by specifying an index we can get a specific value from our dictionary by referencing its key.
 
 ```python
 myDict = {
@@ -43,5 +43,9 @@ myDict = {
 print( myDict[ 'name'] )
 print( myDict[ 'age'] )
 
-print('My name is', myDict['name'], 'and I was born in', myDict['placeOfBirth'], 'and I am', myDict['age'], 'years old')
+my_name=myDict['name']
+my_pob=myDict['placeOfBirth']
+my_age=myDict['age']
+
+print('My name is', my_name, 'and I was born in', my_pob, 'and I am', my_age, 'years old')
 ```
