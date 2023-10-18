@@ -25,6 +25,6 @@ else:
 ```
 ## Practical exercise
 * Ask the user about the weather and their preference for indoor activities
-* Based on those two suggest and activity
+* Based on those two suggest an activity
 * You can make this as simple or a complicated as you like but be sure to include multiple comparisons
 * HINT: You could start by asking `"Is the weather good today? (yes/no)"` then `"Do you prefer outdoor activities? (yes/no)"`
