@@ -43,8 +43,8 @@ Method chaining can make the code more readable by reducing the need for tempora
 * You've intercepted a secret message that's been passed from one of the delegates on the course to another
 * It is gobbledegook but you've also discovered the cypher!
 * Subsitutions have been made with:
->   a space being replaced by #
->   L with ! 
+>*   a space being replaced by #
+>*   L with ! 
 >*   i with £
 >*   e with $
 >*   a with %
