@@ -26,4 +26,4 @@ Here we are chaining three methods. Each method in the chain operates on the res
 * `replace(':', '')`: This replaces colons with nothing
 * `split(' ')`: This splits the string into a list based on spaces
 
-Method chaining can makes the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.
+Method chaining can make the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.
