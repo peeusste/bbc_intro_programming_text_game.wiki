@@ -12,7 +12,7 @@ We can split a string variable into a list using the `split` method. You just ne
 ```python
 text = 'To be or not to be that is the question'
 
-my_list = text.split(' ') # Split the text that is separated by spaces into a mylist 
+my_list = text.split(' ') # Split the text that is separated by spaces into my_list 
 
 print(text)
 print(my_list)
