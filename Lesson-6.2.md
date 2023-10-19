@@ -15,7 +15,7 @@ if randint(1, 5) == 1:
         print('a fly buzzes around annoyingly...')
 ```
 
-*** Exercise 
+### Exercise 
 Add the above random effects code to game so that it runs not just at the start but also every time you move to a new room.
 
 What you may have ended up with is code like now (link to example)
