@@ -7,7 +7,7 @@
 
 ### Method chaining
 
-Another powerful feature of Python (and of many programming languages generally) is that you can chain multiple functions or methods together.
+Another powerful feature of Python (and of many programming languages generally) is the ability to chain multiple functions or methods together.
 
 So if we wanted to replace or remove multiple characters from a string and then split it up into a list we can do this in one go, rather than doing it line by line.
 
