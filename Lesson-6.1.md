@@ -1,4 +1,4 @@
-## Upper and lowercase strings & a refactor
+## Upper and lowercase strings, functions & a refactor
 
 ### upper() and lower()
 
@@ -50,5 +50,24 @@ def look_around(r):
 
 ### Calling our function
 
+```python
+look_around(current_room)
+```
+
 ### Passing a parameter into our function
+
+<<<Jim help>>>
+
+
+We can reuse this new function a third time by introducing the option for the player to type '''look''' at any point.  We don't have to write all the code again, just calling the function again.
+
+And if we want to change the code for looking around we only have to do it one place.
+
+### Refactor the moving around code
+
+Even though we only use this code once, it's getting quite complicated in the middle of our loop.  By pulling that code into it's own function we can tidy up our code and make it easier to read.
+
+<<< Summarize Refactoring benefits >>>
+* When to refactor is usually quite a subjective decision.  You can spend more time refactoring than actually writing new code so it's a balance.  Often a good marker is if a 3rd person is starting to struggle to understand your code, then it's probably time to consider a refactor.
+
 
