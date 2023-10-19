@@ -41,7 +41,7 @@ Here we are chaining three methods. Each method in the chain operates on the res
 
 This makes the code more readable by reducing the need for temporary variables and breaking down complex operations into a series of simpler steps.
 ## Practical exercise
-* Take the famous quote: "The course of true love never did run smooth"
+* Take the famous quote: "The course of true love never did run smooth" (or use your own quote)
 * Split the quote at every space to get individual words
 * Print out the list of words
 * Count and print the number of words in the quote
