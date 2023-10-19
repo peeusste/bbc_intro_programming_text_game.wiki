@@ -16,5 +16,5 @@ my_dict = {
    'strawberry': 'red'
 }
 
-print(my_dict['banana']
+print( my_dict['banana'] )
 ```
