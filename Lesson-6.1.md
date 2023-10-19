@@ -9,7 +9,11 @@
 
 Another powerful feature of Python (and of many programming languages generally) is the ability to chain multiple functions or methods together.
 
-So if we wanted to replace or remove multiple characters from a string and then split it up into a list we can do this in one go, rather than doing it line by line.
+If for example we wanted to refresh my room, it might look something like `myRoom.clean().paintWalls("lilac").hang_curtains().addFurniture("sofa")`.
+
+In Python, the `.`(dot) is like moving to the next step in refreshing our room. We start with our room, and then we keep adding tasks one after the other using the `.` to make our room go through each step.
+
+Or if we wanted to replace or remove multiple characters from a string and then split it up into a list we can also do this in one line, rather than doing it line by line.
 
 ```python
 text = 'To be, or not to be: that is the question'
@@ -22,4 +26,4 @@ Here we are chaining three methods. Each method in the chain operates on the res
 * `replace(':', '')`: This replaces colons with nothing
 * `split(' ')`: This splits the string into a list based on spaces
 
-This makes the code more readable by reducing the need for temporary variables and breaking down complex operations into a series of simpler steps.
+This makes the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.
