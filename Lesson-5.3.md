@@ -21,4 +21,4 @@ print(my_list[6])
 
 Python has a whole load of built-in methods that you can use on strings such as converting to upper/lower case or replacing a character with another.
 
-It is important to note that you cannot change the contents of the original string, and in each of these examples a new string is returned.
+It is important to note that you cannot change the contents of the original string, and in each case a new string is returned.
