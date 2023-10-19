@@ -29,3 +29,19 @@ if 'car' in my_list:
 else:
    print('I couldn\'t find it')
 ```
+
+We can also use ```in``` to check if a key exists in a dictionary...
+
+```python
+my_dict = {
+   'apple': 'green',
+   'banana': 'yellow',
+   'strawberry': 'red'
+}
+fruit = 'banana'
+
+if fruit in my_dict:
+   print( 'Found', fruit, 'in the dictionary' )
+else:
+   print( 'Could not find', fruit, 'in the dictionary')
+```
