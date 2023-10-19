@@ -9,7 +9,7 @@
 
 Another powerful feature of Python (and of many programming languages generally) is the ability to chain multiple functions or methods together.
 
-If for example we wanted to refresh my room, it might look something like `myRoom.clean().paintWalls("lilac").hang_curtains().addFurniture("sofa")`.
+If, for example, we wanted to refresh my room, it might look something like `myRoom.clean().paintWalls("lilac").hang_curtains().addFurniture("sofa")`.
 
 In Python, the `.`(dot) is like moving to the next step in refreshing our room. We start with our room, and then we keep adding tasks one after the other using the `.` notation to make our room go through to the next step.
 
@@ -26,4 +26,4 @@ Here we are chaining three methods. Each method in the chain operates on the res
 * `replace(':', '')`: This replaces colons with nothing
 * `split(' ')`: This splits the string into a list based on spaces
 
-This makes the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.
+Method chaining can makes the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.
