@@ -35,4 +35,5 @@ Here we are chaining three methods:
 * `replace(',', '')`: This replaces commas with nothing (effectively removing them).
 * `replace(':', '')`: This replaces colons with nothing.
 * `split(' ')`: This splits the string into a list based on spaces.
+
 Each method in the chain operates on the result of the previous method. 
