@@ -39,3 +39,20 @@ Method chaining can make the code more readable by reducing the need for tempora
 
 ## Practical exercises
 * Rewrite the going home example above using method chaining so we don't need the `go_home` variable. Use `.upper()` instead of `.lower()`
+* Lesson6.1.py
+* You've intercepted a secret message that's been passed from one of the delegates on the course to another
+* It is gobbledegook but you've also discovered the cypher!
+* Subsitutions have been made with:
+*   a space being replaced by #
+*   L with ! 
+*   i with £
+*   e with $
+*   a with %
+*   o with ^
+*   t with &
+* Copy the `secret_message` code from below and decrypt the secret message and split it into words using ONE LINE of Python
+* Print out the full decryted message 
+* Do the reverse and encrypt the message to check it works
+* Finally accept some user input and encrypt that message
+
+`secret_message = 'H$ll^,#&h£s#£s#%#gr$%&#py&h^n#c^urs$#%nd#I#%m#l$%rn£ng#%#l^&'`
