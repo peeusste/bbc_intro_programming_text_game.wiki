@@ -38,4 +38,4 @@ Here we are chaining three methods. Each method in the chain operates on the res
 Method chaining can make the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.
 
 ## Practical exercises
-* Rewrite the going home example above using method chaining so we don't need the `go_home` variable and using `.upper()`
+* Rewrite the going home example above using method chaining so we don't need the `go_home` variable. Use `.upper()` instead of `.lower()`
