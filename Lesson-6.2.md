@@ -18,6 +18,8 @@ if randint(1, 5) == 1:
 ### Exercise 
 Add the above random effects code to game so that it runs not just at the start but also every time you move to a new room.
 
+---
+
 What you may have ended up with is code like now (link to example)
 
 There is quite a lot of code being duplicated.  And if we want to add extra effects we will need to edit the code in 2 places.  This is extra work, brings a risk of us making a mistake and is a great opportunity for us to refactor the code.
