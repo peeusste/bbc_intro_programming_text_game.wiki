@@ -35,8 +35,14 @@ my_list = text.replace(',','').replace(':','').split(' ')
 print(my_list)
 ```
 Here we are chaining three methods. Each method in the chain operates on the result of the previous method. 
-* `replace(',', '')`: This replaces commas with nothing (effectively removing them).
-* `replace(':', '')`: This replaces colons with nothing.
-* `split(' ')`: This splits the string into a list based on spaces.
+* `replace(',', '')`: This replaces commas with nothing (effectively removing them)
+* `replace(':', '')`: This replaces colons with nothing
+* `split(' ')`: This splits the string into a list based on spaces
 
 This makes the code more readable by reducing the need for temporary variables and breaking down complex operations into a series of simpler steps.
+## Practical exercise
+* Take the famous quote: "The course of true love never did run smooth"
+* Split the quote at every space to get individual words
+* Print out the list of words
+* Count and print the number of words in the quote
+* Print out the first word and the last word
