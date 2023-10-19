@@ -9,7 +9,8 @@ user_input = input('Do you want to go home? (yes/no)>')
 go_home = user_input.lower()
 if go_home=='yes':
      print('Ok, grab your coat and I\'ll take you home')
-else: print('Great let\'s order some tea and cake')
+else: 
+     print('Great let\'s order some tea and cake')
 
 ```
 
@@ -35,3 +36,6 @@ Here we are chaining three methods. Each method in the chain operates on the res
 * `split(' ')`: This splits the string into a list based on spaces
 
 Method chaining can make the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.
+
+## Practical exercises
+* Rewrite the going home example above using method chaining so we don't need the `go_home` variable and using `.upper()`
