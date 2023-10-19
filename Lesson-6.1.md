@@ -43,15 +43,13 @@ Method chaining can make the code more readable by reducing the need for tempora
 * You've intercepted a secret message that's been passed from one of the delegates on the course to another
 * It is gobbledegook but you've also discovered the cypher!
 * Subsitutions have been made with:
-
-*   a space being replaced by #
+>*   a space being replaced by #
 >*   L with ! 
-*   i with £
-*   e with $
-*   a with %
-*   o with ^
-*   t with &
-
+>*   i with £
+>*   e with $
+>*   a with %
+>*   o with ^
+>*   t with &
  
 * Copy the `secret_message` code from below and decrypt the secret message and split it into words using ONE LINE of Python
 * Print out the full decryted message 
