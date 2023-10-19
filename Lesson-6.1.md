@@ -1,9 +1,12 @@
 ## Upper and lowercase strings
 
 ### upper() and lower()
+Two very useful string methods are 
+
+`lower()` Converts a string into lower case
+`upper()` Converts a string into upper case
 
 
-<<< go for it here Jim >>>
 
 ### Method chaining
 
@@ -26,4 +29,4 @@ Here we are chaining three methods. Each method in the chain operates on the res
 * `replace(':', '')`: This replaces colons with nothing
 * `split(' ')`: This splits the string into a list based on spaces
 
-Method chaining can make the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.
+Method chaining can make the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.[upper()](https://www.w3schools.com/python/ref_string_upper.asp)	Converts a string into upper case
