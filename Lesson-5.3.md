@@ -24,7 +24,7 @@ It is important to note that you cannot change the contents of the original stri
 
 Python has a whole load of built-in methods that you can use on strings such as converting to upper/lower case or replacing a character with another.
 
-Another powerful feature of Python is that you can chain multiple functions or methods together.
+We won't use this until later in the course but worth mentioning here that another powerful feature of Python is that you can chain multiple functions or methods together.
 
 So if we wanted to replace or remove multiple characters from a string and then split it up into a list we can do this in one go, rather than doing it line by line.
 
