@@ -27,6 +27,8 @@ What you may have ended up with is code like now (link to example)
 
 There is quite a lot of code being duplicated.  And if we want to add extra effects we will need to edit the code in 2 places.  This is extra work, brings a risk of us making a mistake and is a great opportunity for us to refactor the code.
 
+### Creating a function
+
 What if we take out the code for looking around, and create our own function that we can call anywhere we want in the code.  It's a bit like bringing in the random code, but instead, this time it's our own code.
 
 Our function could look a little like this...
@@ -45,3 +47,8 @@ def look_around(r):
             print('a fly buzzes around annoyingly...')
     print()
 ```
+
+### Calling our function
+
+### Passing a parameter into our function
+
