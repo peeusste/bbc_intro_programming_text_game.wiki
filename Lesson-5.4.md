@@ -18,3 +18,14 @@ my_dict = {
 
 print( my_dict['banana'] )
 ```
+
+But what if we want to check if item exists in a list?   We can use the ```in``` keyword, like this...
+
+```python
+my_list = ['bike', 'car', 'boat']
+
+if 'car' in my_list:
+   print('I\'ve found it')
+else:
+   print('I couldn\'t find it')
+```
