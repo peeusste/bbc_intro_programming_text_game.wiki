@@ -1,7 +1,8 @@
-## Upper, lower and method chains
+## Methods 
+Methods are operations that are specific to objects. We used the `split` method on strings earlier
 
 ### The upper() and lower() string methods
-Two very useful string methods are `lower()` which converts a string into lower case and `upper()` which converts a string into upper case
+Two very useful string methods are `lower()` which converts a string into lower case; and `upper()` which converts a string into upper case
 
 This can be handy when you want to check user input matches something specific
 ```python
@@ -11,7 +12,6 @@ if go_home=='yes':
      print('Ok, grab your coat and I\'ll take you home')
 else: 
      print('Great let\'s order some tea and cake')
-
 ```
 
 ### Method chaining
@@ -35,10 +35,10 @@ Here we are chaining three methods. Each method in the chain operates on the res
 * `replace(':', '')`: This replaces colons with nothing
 * `split(' ')`: This splits the string into a list based on spaces
 
-Method chaining can make the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps.
+Method chaining can make the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps
 
 ## Practical exercises
-1. Rewrite the going home example above using method chaining so we don't need the `go_home` variable. Use `.upper()` instead of `.lower()`
+1. Rewrite the going home example above using method chaining so we don't need the `user_input` variable. Use `.upper()` instead of `.lower()`
 2. Code breaker!
 * You've intercepted a secret message that's been passed from one of the delegates on the course to another
 * It is gobbledegook but you've also discovered the cypher!
