@@ -43,10 +43,14 @@
 
 <details>
 <summary>Lesson 4</summary>
-## Dictionaries, Modules and Random
+### Dictionaries, Modules and Random
+
 4.1 [Dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.1)
+
 4.2 [Modules and Random](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.2)
+
 4.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.3)
+
 </details>
 
 <details>
