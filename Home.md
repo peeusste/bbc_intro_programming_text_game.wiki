@@ -3,8 +3,6 @@
 <details>
 <summary>Lesson 1</summary>
 
-## Printing, variables, input and comments
-
 1.1 [Printing to the screen](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.1)
 
 1.2 [Storing values in variables](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.2)
@@ -18,8 +16,6 @@
 <details>
 <summary>Lesson 2</summary>
 
-## Loops and decisions
-
 2.1 [Making decisions](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.1)
 
 2.2 [Loops](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.2)
@@ -32,11 +28,55 @@
 <details>
 <summary>Lesson 3</summary>
 
-## Lists, more complex decisions and splitting up text
-
 3.1 [Lists](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.1)
 
 3.2 [More decisions, compound conditionals](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.2)
 
 3.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.4)
 </details>
+
+<details>
+<summary>Lesson 4</summary>
+
+4.1 [Dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.1)
+
+4.2 [Modules and Random](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.2)
+
+4.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.3)
+
+</details>
+
+<details>
+<summary>Lesson 5</summary>
+
+5.1 [Dictionary of Dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.1)
+
+5.2 [Managing lists](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.2)
+
+5.3 [Playing with text](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.3)
+
+5.4 [Checking for data in your lists and dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.4)
+
+5.5 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.5)
+
+</details>
+
+<details>
+<summary>Lesson 6</summary>
+
+6.1 [More cools stuff with strings](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.1)
+
+6.2 [Refactoring](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.2)
+
+6.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.3)
+
+</details>
+
+<details>
+<summary>Lesson 7</summary>
+</details>
+
+<details>
+<summary>Lesson 8</summary>
+</details>
+
