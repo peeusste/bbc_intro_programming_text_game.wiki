@@ -16,7 +16,7 @@ Variables can be of different **types** e.g. x = 5 is an integer and y = "fred" 
 
 Integers are just whole numbers that can be negative, zero or positive eg -6, 0 or 153
 
-You can even ask Python what the type of a variable is by (not unsurprisingly) using the type keyword
+You can even ask Python what the type of a variable is by (not unsurprisingly) using the `type` keyword
 
 ```python
 any_string = "This is a string"
@@ -74,6 +74,6 @@ age = 54
 personsName = "Simon"
 print(personsName, 'is', age, 'years old')
 ```
-## Practical exercise
+## Challenge
 * Create two variables for two people's names and two for their ages. Assign them some values
 * Print out their names, ages and combined age
