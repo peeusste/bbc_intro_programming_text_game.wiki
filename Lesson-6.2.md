@@ -1,6 +1,16 @@
 ## Functions, tidying up and refactoring your code
+Functions are just named blocks of code that you can call whenever you want
 
-It's time to have look at code we have written so far for our text adventure. Notice how our nice random atmospheric effect only runs once during the first description at the start of the game.
+You use the `def` keyword to define a function, then call it using the name you gave it
+
+```python
+def say_hello():
+  print("Hello from this function")
+
+say_hello()
+```
+
+Now, it's time to have look at code we have written so far for our text adventure. Notice how our nice random atmospheric effect only runs once during the first description at the start of the game.
 
 It would be nice if you got the chance of that effect every time you move to a new room. Also I'd like to make the effect a bit more interesting like this:
 
