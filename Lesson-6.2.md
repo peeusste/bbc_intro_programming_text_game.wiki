@@ -1,4 +1,5 @@
 ## Functions, tidying up and refactoring your code
+### Functions
 Functions are just named blocks of code that you can call whenever you want
 
 You use the `def` keyword to define a function, then call it using the name you gave it
@@ -63,8 +64,17 @@ look_around(current_room)
 
 ### Passing a parameter into our function
 
-<<<Jim help>>>
+You can pass data, known as parameters, into functions. We've seen this already with Pythons built-in functions like `input`, `replace` and `split`
 
+To pass data into a function you just put it in the parentheses after the function name. 
+```python
+def say_hello(person):
+  print("Hello,", person)
+
+say_hello("Sanjay")
+user_name=input("What's your name?")
+say_hello (user_name)
+```
 
 We can reuse this new function a third time by introducing the option for the player to type '''look''' at any point.  We don't have to write all the code again, just calling the function again.
 
