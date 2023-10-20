@@ -1,5 +1,13 @@
 ## Bringing it all together
 
+### Summary
+In this lesson we looked at printing to the screen, storing values in variables, getting user input from the keyboard
+
+```python
+my_name = input("What's your name? ") 
+print("Hello", my_name) 
+```
+
 You can document your code using comments
 
 ```python
