@@ -6,13 +6,13 @@ A boolean is the simplest data type; it’s either `True` or `False` (note the c
 Booleans can be used when we need to run one part of our code only `if` a certain condition is met
 
 ```python
-car_is_broken=True
-if car_is_broken==True: 
+car_is_broken = True
+if car_is_broken == True: 
     print("I am taking the bus!")
 ```
 Just as in English we don't need to say "if the car is broken is true", we can just write
 ```python
-car_is_broken=True
+car_is_broken = True
 if car_is_broken: 
     print("I am taking the bus!")
 ```
@@ -30,7 +30,7 @@ If we wanted to check if the previous conditions was not true but meets some oth
 x = 3 
 if x > 3:
    print("x is a number greater than 3")
-elif x==3:
+elif x == 3:
     print("x is equal to 3")
 else: print("x must be less than 3!")
 ``` 
@@ -44,7 +44,7 @@ Here is a list of commons conditions which can be combined with the if statement
 * Greater than: a > b
 * Greater than or equal to: a >= b
 
-# Practical exercise
+# Challenge
 * Set a predefined password
 * Prompt the user to enter a password 
 * If they enter the wrong password display an error message. If it's correct then display a success message
