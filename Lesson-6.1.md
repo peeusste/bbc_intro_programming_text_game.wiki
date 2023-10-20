@@ -4,7 +4,7 @@
 
 Methods are operations that are specific to objects. We used the `split` method on strings earlier
 
-Two very useful string methods are `lower()` which converts a string into lower case; and `upper()` which converts a string into upper case
+Two other very useful string methods are `lower()` which converts a string into lower case; and `upper()` which converts a string into upper case
 
 This can be handy when you want to check user input matches something specific
 ```python
