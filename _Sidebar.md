@@ -2,6 +2,7 @@
 
 <details>
 <summary>Lesson 1</summary>
+
 1.1 [Printing to the screen](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.1)
 
 1.2 [Storing values in variables](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.2)
@@ -15,8 +16,6 @@
 <details>
 <summary>Lesson 2</summary>
 
-## Loops and decisions
-
 2.1 [Making decisions](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.1)
 
 2.2 [Loops](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.2)
@@ -29,8 +28,6 @@
 <details>
 <summary>Lesson 3</summary>
 
-## Lists, more complex decisions and splitting up text
-
 3.1 [Lists](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.1)
 
 3.2 [More decisions, compound conditionals](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.2)
@@ -40,8 +37,6 @@
 
 <details>
 <summary>Lesson 4</summary>
-
-### Dictionaries, Modules and Random
 
 4.1 [Dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.1)
 
