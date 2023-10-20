@@ -48,10 +48,28 @@
 
 <details>
 <summary>Lesson 5</summary>
+
+5.1 [Dictionary of Dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.1)
+
+5.2 [Managing lists](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.2)
+
+5.3 [Playing with text] (https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.3)
+
+5.4 [Checking for data in your lists and dictionaries] (https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.4)
+
+5.5 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.5)
+
 </details>
 
 <details>
 <summary>Lesson 6</summary>
+
+6.1 [More cools stuff with strings](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.1)
+
+6.2 [Refactoring](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.2)
+
+6.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.3)
+
 </details>
 
 <details>
