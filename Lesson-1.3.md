@@ -26,9 +26,9 @@ age = int(input('Enter your age:'))
 print('You are', age, 'years old!')
 ```
 
-## Practical exercise
+## Challenge
 * Prompt the user to enter their favourite pizza and favourite topping
 * Print a message incorporating the pizza and topping. For example, saying it's a good choice and it's your favourite too (be creative!)
 
-Extra exercise
+Extra challenge
 * Prompt the user to enter three numbers. Then, output the sum of the three numbers
