@@ -66,14 +66,15 @@ look_around(current_room)
 
 You can pass data, known as parameters, into functions. We've seen this already with Pythons built-in functions like `input`, `replace` and `split`
 
-To pass data into a function you just put it in the parentheses after the function name. 
+To pass data into a function you just put it in the parentheses after the function name, either explicitly or as a named variable. 
 ```python
 def say_hello(person):
   print("Hello,", person)
 
 say_hello("Sanjay")
-user_name=input("What's your name?")
-say_hello (user_name)
+
+user_name = input("What's your name?")
+say_hello(user_name)
 ```
 
 We can reuse this new function a third time by introducing the option for the player to type '''look''' at any point.  We don't have to write all the code again, just calling the function again.
