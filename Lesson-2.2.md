@@ -14,7 +14,7 @@ while x = 1: # Any following statements will be executed as long the condition (
 Which is the same as
 
 ```python
-x=1
+x = 1
 while True: 
    print(x)
 ```
@@ -46,6 +46,6 @@ while True:
     print("You entered:", user_input)
 ```
 
-## Practical exercise
+## Challenge
 * Create a countdown timer that counts down from a specified number entered by the user until it reaches zero
 * Use appropriate messaging, like at a rocket launching!
