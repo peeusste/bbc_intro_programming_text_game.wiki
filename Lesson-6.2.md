@@ -37,7 +37,7 @@ height = 10
 area = width * height
 print("The area of the rectangle is:", area)
 ```
-Whilst this is great, it would be much nicer if we could re-use parts of the code. To do this we can refactor it and turn the area calculation into a function
+Whilst this is great, it would be much nicer if we could re-use parts of the code. To do this we can refactor it and turn the area calculation into a function. As well as just "doing something" functions can also `return` a desired result. In this example we `return` the value for the area
 
 ```python
 def calculate_area(width, height):
