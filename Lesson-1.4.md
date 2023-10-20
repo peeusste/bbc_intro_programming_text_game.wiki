@@ -16,6 +16,7 @@ x = 4
 # this is another comment
 ```
 
+### Back to our game
 Bringing it all together we get...
 
 ```python
