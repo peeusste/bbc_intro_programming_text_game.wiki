@@ -56,6 +56,6 @@ Method chaining can make the code more readable by reducing the need for tempora
 * Copy the `secret_message` code from below and decrypt the secret message using ONE LINE of Python
 * Print out the full decryted message 
 * Do the reverse and encrypt the message to check it works. HINT: both messages should be equal
-* Finally accept some user input, encrypt that message and print it out
+* Finally, accept some user input, encrypt that message and print it out
 
 `secret_message = 'H$ll^,#&h£s#£s#%#gr$%&#py&h^n#c^urs$#%nd#I#%m#l$%rn£ng#%#l^&'`
