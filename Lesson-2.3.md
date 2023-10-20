@@ -1,4 +1,14 @@
 ## Bringing it all together
+### Summary
+We looked at booleans, Making decisions and loops.
+* `if`: Checks a condition and runs code if it's `True`.
+* `elif`: If the previous conditions aren't met, checks another condition.
+* `else`: Runs a default block of code if no previous conditions are `True`.
+* Only one block (from `if`, `elif`, or `else`) executes based on the first true condition.
+
+
+
+
 Let's bring loops and conditionals together in our developing code game.
 
 *Pay attention to the whitespace, and see what happens if you don't?*
