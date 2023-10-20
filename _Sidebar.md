@@ -53,9 +53,9 @@
 
 5.2 [Managing lists](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.2)
 
-5.3 [Playing with text] (https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.3)
+5.3 [Playing with text](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.3)
 
-5.4 [Checking for data in your lists and dictionaries] (https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.4)
+5.4 [Checking for data in your lists and dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.4)
 
 5.5 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.5)
 
