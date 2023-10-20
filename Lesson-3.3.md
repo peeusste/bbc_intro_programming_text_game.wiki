@@ -1,5 +1,8 @@
 ## Bringing it all together
+### Summary
+***Jim to do ***
 
+### Back to the game
 ```python
 # introduce lists, indexes, increments, checking, more complex conditionals,
 
