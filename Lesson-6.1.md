@@ -58,4 +58,4 @@ Method chaining can make the code more readable by reducing the need for tempora
 * Do the reverse and encrypt the message to check it works. HINT: both messages should be equal
 * Finally, accept some user input, encrypt that message and print it out
 
-`secret_message = 'H$ll^,#&h£s#£s#%#gr$%&#py&h^n#c^urs$#%nd#I#%m#l$%rn£ng#%#l^&'`
+```secret_message = 'H$ll^,#&h£s#£s#%#gr$%&#py&h^n#c^urs$#%nd#I#%m#l$%rn£ng#%#l^&'```
