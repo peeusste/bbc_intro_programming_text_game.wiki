@@ -40,3 +40,23 @@
 
 3.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.4)
 </details>
+
+<details>
+<summary>Lesson 4</summary>
+</details>
+
+<details>
+<summary>Lesson 5</summary>
+</details>
+
+<details>
+<summary>Lesson 6</summary>
+</details>
+
+<details>
+<summary>Lesson 7</summary>
+</details>
+
+<details>
+<summary>Lesson 8</summary>
+</details>
