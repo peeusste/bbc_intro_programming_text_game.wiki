@@ -1,7 +1,24 @@
 ## Bringing it all together
 ### Summary
-***Jim to do ***
 
+In this sections we looked at creating lists, adding an item to a list and how we can iterate through a list using a while loop
+```python
+my_fruits = ["apple", "banana", "cherry"]
+my_fruits.append("strawberry")
+x = 0
+
+while x < len(my_fruits):
+   print('In my list I have', my_fruits [x])
+   x = x + 1
+```
+We also saw how to make multiple comparisons in one statement 
+
+```python
+user_input = input('What do you want to do >')
+
+if user_input == 'go' or user_input == 'move':
+    print('you move forwards')
+```
 ### Back to the game
 ```python
 # introduce lists, indexes, increments, checking, more complex conditionals,
