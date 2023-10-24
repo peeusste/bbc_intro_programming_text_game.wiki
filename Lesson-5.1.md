@@ -14,7 +14,7 @@ myDict = {
 }
 ```
 
-If we wanted to create a data structure to capture the details of several people we could combine a dictionary of each of them together into a combined dictionary like this...
+If we wanted to create a data structure to capture the details of several people we could combine a dictionary of each of them together into a combined dictionary like this:
 
 ```python
 people = {
@@ -35,7 +35,7 @@ print( people['simon'] ['age'] ) # print out just one value of the sub-dictionar
 ```
 * 'simon' and 'rani' are names of the nested dictionaries but are also keys in the outer-dictionaries
 * You need a comma after each of the nested dictionaries
-* Nested dictionaries use a colon instead of an equal sign.
+* Nested dictionaries use a colon instead of an equal sign
 * Whitespace really helps here to help you understand your data
 
 
