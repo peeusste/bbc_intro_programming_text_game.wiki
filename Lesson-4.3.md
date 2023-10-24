@@ -1,6 +1,7 @@
-## Summary
+## Bringing it all together
+### Summary
 
-In the lesson we looked at creating a dictionary as a set of key-value pairs... 
+In this lesson we looked at creating a dictionary as a set of key-value pairs... 
 
 The keys are strings which map to the value (eg a string or a number)
 
@@ -23,7 +24,7 @@ myDict.pop('key1')
 print(myDict['key1']) # Will give an error as it's been removed
 ```
 
-## Bringing it all together
+### Back to the game
 
 ```python
 # dictionaries, modules and random
