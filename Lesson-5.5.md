@@ -36,6 +36,9 @@ print( people['rani']['name'],'is very fond of', people['rani']['likes'] ) # pri
 ```
 
 ### Back to the game
+
+<details closed>
+<summary>Show code</summary>
 ```python
 #  convert room data from list to dictionary, split command and use of len
 
@@ -91,6 +94,6 @@ while True:
     print('you are in', rooms[current_room]['description'])
     print()
 ```
-
+</details>
 ---
 Save your work as code5.py
