@@ -3,11 +3,11 @@
 
 In this lesson we looked at creating a dictionary as a set of key-value pairs 
 
-The keys are strings which map to a value (eg a string or a number)
+* The keys are strings which map to a value (eg a string or a number)
 
-You can access the key's value by specifying its corresponding key in square brackets
+* You can access the key's value by specifying its corresponding key in square brackets
 
-Likewise you can change the value associated with a key, add or remove a key-value pair
+* Likewise you can change the value associated with a key, add or remove a key-value pair
 ```python
 
 myDict = {
@@ -27,7 +27,12 @@ myDict.pop('key1')
 print(myDict['key1']) # Will give an error as it's been removed
 ```
 
-<<< Jim to-do: Modules and Random Summary>>>
+We also saw how you could `import` a named module and then access the functions inside it
+```python
+import random # bring the prewritten random code into our code
+
+print(random.randint(1, 10)) # print a random whole number between 1 and 10
+```
 
 ### Back to the game
 
