@@ -1,5 +1,9 @@
 ## Bringing it all together
 
+### Summary
+
+
+### Back to the game
 ```python
 #  convert room data from list to dictionary, split command and use of len
 
