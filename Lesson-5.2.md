@@ -1,10 +1,14 @@
-## What is the length of my list and why does it matter?
+## Managing lists
 
+### What is the length of my list and why does it matter?
+
+The Python list method `len()` returns the number of elements in a list
 ```python
-len()
+my_list = [123, 'red', 'kangaroos']
+print(len(my_list))
 ```
 
-## IndexError: list index out of range - aaagghhhh!
+### IndexError: list index out of range - aaagghhhh!
 
 What is happening here?  Can you explain this error?
 
