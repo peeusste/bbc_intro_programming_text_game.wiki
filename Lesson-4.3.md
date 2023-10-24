@@ -3,11 +3,11 @@
 
 In this lesson we looked at creating a dictionary as a set of key-value pairs... 
 
-The keys are strings which map to the value (eg a string or a number)
+The keys are strings which map to a value (eg a string or a number)
 
 You can access the key's value by specifying its corresponding key in square brackets
 
-Likewise you can change the value associated with a key, or add or remove a key-value pair
+Likewise you can change the value associated with a key, add or remove a key-value pair
 ```python
 
 myDict = {
@@ -16,10 +16,13 @@ myDict = {
     }
 
 print(myDict['key2']) # Will print 42
+
 myDict['key1'] = 'I love hotdogs'
 print(myDict['key1']) # Will print I love hotdogs
+
 myDict['address'] = '13 Acacia Avenue, AB22'
 print('I live at', myDict['address'])
+
 myDict.pop('key1')
 print(myDict['key1']) # Will give an error as it's been removed
 ```
