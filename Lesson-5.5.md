@@ -1,7 +1,34 @@
 ## Bringing it all together
 
 ### Summary
+In this lession we looked at dictionary of dictionaries
 
+We first defined a dictionary using curly braces `{}` and containing key-value pairs separated by colons
+
+In a dictionary of dictionaries, the value associated with a key is just another dictionary
+
+```python
+simon = {
+        'name': 'Simon',
+        'likes': 'hobbits'
+    }
+rani = {
+        'name': 'Rani',        
+        'likes': 'hockey'
+    }
+
+people = {
+    'simon': simon,
+    'rani': rani
+}
+```
+
+To access elements in a dictionary of dictionaries, you'll use the keys, starting from the outermost dictionary and moving inwards using square brackets to get the desired value
+
+```python
+print( people['simon'] ) # print out the whole of the sub-dictionary 'simon'
+print( people['rani']['name'],'is very fond of', people['rani']['likes'] ) # print out what Rani likes
+```
 
 ### Back to the game
 ```python
