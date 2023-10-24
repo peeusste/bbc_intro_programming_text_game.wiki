@@ -17,8 +17,8 @@ myDict = {
 
 print(myDict['key2']) # Will print 42
 
-myDict['key1'] = 'I love hotdogs'
-print(myDict['key1']) # Will print I love hotdogs
+myDict['key1'] = 'I love vegan hotdogs'
+print(myDict['key1']) # Will print I love vegan hotdogs
 
 myDict['address'] = '13 Acacia Avenue, AB22'
 print('I live at', myDict['address'])
