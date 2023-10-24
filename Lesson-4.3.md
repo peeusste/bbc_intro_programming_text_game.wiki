@@ -1,7 +1,7 @@
 ## Bringing it all together
 ### Summary
 
-In this lesson we looked at creating a dictionary as a set of key-value pairs... 
+In this lesson we looked at creating a dictionary as a set of key-value pairs 
 
 The keys are strings which map to a value (eg a string or a number)
 
