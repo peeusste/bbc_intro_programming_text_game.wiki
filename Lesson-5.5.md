@@ -7,7 +7,7 @@ We first defined a dictionary using curly braces `{}` and containing key-value p
 
 In a dictionary of dictionaries, the value associated with a key is just another dictionary
 <details open>
-<summary>Reveal code
+<summary>Reveal code</summary>
 ```python
 simon = {
         'name': 'Simon',
@@ -23,7 +23,7 @@ people = {
     'rani': rani
 }
 ```
-</summary>
+<details>
 To access elements in a dictionary of dictionaries, you'll use the keys, starting from the outermost dictionary and moving inwards using square brackets to get the desired value
 
 ```python
