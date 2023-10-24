@@ -21,7 +21,7 @@ x = 4
 Bringing it all together we get...
 
 <details open>
-<summary>Reveal code/summary>
+<summary>Reveal code</summary>
 
 ```python
 # sequential order of instructions, input & output and variables
