@@ -27,6 +27,8 @@ myDict.pop('key1')
 print(myDict['key1']) # Will give an error as it's been removed
 ```
 
+<<< Jim to-do: Modules and Random Summary>>>
+
 ### Back to the game
 
 ```python
