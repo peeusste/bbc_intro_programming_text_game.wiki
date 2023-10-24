@@ -6,7 +6,7 @@ In this lession we looked at dictionary of dictionaries
 We first defined a dictionary using curly braces `{}` and containing key-value pairs separated by colons
 
 In a dictionary of dictionaries, the value associated with a key is just another dictionary
-<details open>
+<details closed>
 
 <summary>Reveal code</summary>
 
