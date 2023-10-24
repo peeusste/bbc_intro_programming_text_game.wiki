@@ -23,7 +23,7 @@ people = {
     'rani': rani
 }
 ```
-<details>
+</details>
 To access elements in a dictionary of dictionaries, you'll use the keys, starting from the outermost dictionary and moving inwards using square brackets to get the desired value
 
 ```python
