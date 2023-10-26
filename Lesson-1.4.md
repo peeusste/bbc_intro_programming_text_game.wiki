@@ -26,10 +26,10 @@ Bringing it all together we get...
 ```python
 # sequential order of instructions, input & output and variables
 
-myFirstVariable = input('What do you want to do? >')
+my_first_variable = input('What do you want to do? >')
 
 
-print('You typed - ', myFirstVariable, ' - I don\'t know what to do about that')
+print('You typed - ', my_first_variable, ' - I don\'t know what to do about that')
 ```
 </details>
 
