@@ -67,12 +67,12 @@ x = 54
 print('Simon is', x, 'years old')
 ```
 
-It's normally good practice to use descriptive variable names to aid readability of your code
+It's normally good practice to use descriptive variable names to aid readability of your code. Python favours snake_case (words separated with underscores) over camelCase (words joined together, and the first letter of each subsequent word is capitalized)
 
 ```python
 age = 54
-personsName = "Simon"
-print(personsName, 'is', age, 'years old')
+persons_name = "Simon"
+print(persons_name, 'is', age, 'years old')
 ```
 ## Challenge
 * Create two variables for two people's names and two for their ages. Assign them some values
