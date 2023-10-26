@@ -10,7 +10,7 @@ print('Hello, World!')
 
 Then click on Run
 
-If you need to print an apostrophe '
+If you need to print an apostrophe `'`
 
 ```python
 print('this won't work')
