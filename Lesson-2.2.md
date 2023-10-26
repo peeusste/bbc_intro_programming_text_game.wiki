@@ -2,13 +2,13 @@
 
 Loops are a common programming structure that keep repeating statements or code until certain conditions are met.
 
-We will be looking at a ```while``` loop.
+We will be looking at a `while` loop.
 
-```while``` loops we can execute a set of statements as long as a condition is true.
+With `while` loops we can execute a set of statements as long as a condition is `True`.
 
 ```python
 x = 1
-while x = 1: # Any following statements will be executed as long the condition (x=1) is TRUE
+while x == 1: # Any following statements will be executed as long the condition (x is equal to 1) is True
    print(x) 
 ```
 Which is the same as
@@ -30,9 +30,9 @@ while i < 15:
 
 Loops become really powerful when they are controlled by external factors such as user input
 ```python
-stopValue=int(input("How many numbers shall I print"))
+stop_value=int(input("How many numbers shall I print"))
 i = 0
-while i < stopValue:
+while i < stop_value:
   print("Number:",i)
   i +=1 # Note the shorthand way of writing i = i + 1
 ```
@@ -41,7 +41,7 @@ while i < stopValue:
 # This program will keep asking the user for input until they type "exit"
 while True:
     user_input = input("Enter something (type 'exit' to quit): ")
-    if user_input == "exit":
+    if user_input == 'exit':
         break
     print("You entered:", user_input)
 ```
