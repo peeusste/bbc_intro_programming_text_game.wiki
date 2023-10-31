@@ -36,6 +36,9 @@ print(random.randint(1, 10)) # print a random whole number between 1 and 10
 
 ### Back to the game
 
+<details closed>
+<summary>Reveal code</summary>
+
 ```python
 # dictionaries, modules and random
 
@@ -71,6 +74,7 @@ while True:
     else:
         print('sorry, I don\'t know how to help you')
 ```
+</details>
 
 ---
 Please save this as code4.py
