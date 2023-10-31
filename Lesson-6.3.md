@@ -1,5 +1,18 @@
 ## Bringing it all together
 
+
+### Tidying up our game
+
+This time we are going to do some refactoring on our code and add a couple of small improvements.
+* Convert all input to lowercase to stop any issues with case
+* Create a function to handle the description code.  Call it lookaround()
+* Make our random environment feature a bit more exciting by picking one of a few random pieces of text to display.
+* Create a function to move us from room to room
+* Improve our error handling by providing a meaningful message if we pick a direction that doesn't exist.  (Hint: check the rooms keys using the 'in' keyword)
+
+<details closed>
+<summary>Reveal code</summary>
+
 ```python
 # first refactor with functions, 'lowercase' and 'in'
 
@@ -75,5 +88,7 @@ while True:
     else:
         print('sorry, I don\'t know how to help you')
 ```
+</details>
+
 ---
 Save your work as code6.py
