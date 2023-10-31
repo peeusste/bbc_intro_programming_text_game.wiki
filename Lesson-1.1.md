@@ -16,7 +16,13 @@ If you need to print an apostrophe `'`
 print('this won't work')
 ```
 ```python
-print('this won\t fail')
+print('this won\'t fail')
+```
+
+To get round having to esacape apostrophes we can just use double quotes
+
+```python
+print("this won't fail either")
 ```
 
 ## Challenge
