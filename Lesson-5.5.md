@@ -35,7 +35,14 @@ print( people['simon'] ) # print out the whole of the sub-dictionary 'simon'
 print( people['rani']['name'],'is very fond of', people['rani']['likes'] ) # print out what Rani likes
 ```
 
-### Back to the game
+### Taking our game to the next level.
+
+OK, hold onto your hats, we are going to supercharge our game.  Here's what you need to do -
+* Convert our list of rooms into a dictionary (keys - 'description' and a direction e.g. 'North' which has a value of a new room to go to.
+* It might be easy to plan out your rooms, keep it simple to start with, maybe just 3.
+* Take commands like "Go North", split it so you have a command and then a destination.  You can use the destination as a key to get the next room.
+* Rewrite the move code to move through the map.  We now are no longer just cycling through a list but actively exploring a space you define.
+
 
 <details closed>
 <summary>Show code</summary>
