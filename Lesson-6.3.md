@@ -14,7 +14,18 @@ print(amend_text) # to remove the comma and the colon use the replace method - c
 We also how we could use functions to tidy up code so it was more modular and re-usable. This refactoring process becomes vital as our programs grow in size and complexity
 
 We define a function using the `def` keyword and return a value using the `return` keyword. Functions can also take parameters which are passed in between the parentheses
-JIM TO FINISH
+```python
+# function definition with num as the single parameter
+def get_square(num):
+    return num * num
+
+# function call
+square = get_square(3)
+
+print('Square:',square)
+
+```
+
 
 ### Tidying up our game
 
