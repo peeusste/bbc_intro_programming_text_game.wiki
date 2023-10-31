@@ -94,10 +94,10 @@ while True:
             current_room = rooms[current_room][user_input[1]]
             print('moving you', user_input[1])
         else:
-            print('you can\t go in that direction')
+            print("you can't go in that direction")
 
     else:
-        print('sorry, I don\'t know how to help you')
+        print("sorry, I don't know how to help you")
 
     print('you are in', rooms[current_room]['description'])
     print()
