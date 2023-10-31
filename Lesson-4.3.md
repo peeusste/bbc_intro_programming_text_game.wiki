@@ -77,7 +77,7 @@ while True:
         print('you are in', rooms[room_index])
 
     else:
-        print('sorry, I don\'t know how to help you')
+        print("sorry, I don't know how to help you")
 ```
 </details>
 
