@@ -10,7 +10,7 @@ Now we are going to introduce another data structure to give us even more flexib
 
 ### Defining or creating a dictionary
 
-The simplest way to think of a dictionary is as a set of key value pairs...
+The simplest way to think of a dictionary is as a set of key-value pairs...
 
 ```python
 myDict = {
