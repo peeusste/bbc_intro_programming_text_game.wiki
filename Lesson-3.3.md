@@ -1,7 +1,7 @@
 ## Bringing it all together
 ### Summary
 
-In this sections we looked at creating lists, adding an item to a list using `append` and how we can iterate through a list using a `while` loop
+In this sections we looked at creating lists; adding an item to a list using `append`; and how we can iterate through a list using a `while` loop
 ```python
 my_fruits = ["apple", "banana", "cherry"]
 my_fruits.append("strawberry")
