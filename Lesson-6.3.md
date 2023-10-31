@@ -2,7 +2,7 @@
 
 ### Summary
 
-Phew. We've come a long way, we looked at doing cool stuff with strings. We converted strings using the `upper()` and `lower()` methods and how we can  chain functions together using the `.` notation. 
+Phew, we've come a long way. We looked at doing cool stuff with strings. We converted strings using the `upper()` and `lower()` methods and how we can  chain functions together using the `.` notation. 
 ```python
 
 text = 'To RemOVe THe cOmMa, and tHe cOlon: use the replace metHod - conVErt To lowEr cAse with .lower()' 
