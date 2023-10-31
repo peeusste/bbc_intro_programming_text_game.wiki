@@ -96,5 +96,6 @@ while True:
     print()
 ```
 </details>
+
 ---
 Save your work as code5.py
