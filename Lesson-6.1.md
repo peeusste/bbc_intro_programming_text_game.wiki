@@ -11,9 +11,9 @@ This can be handy when you want to check user input matches something specific
 user_input = input('Do you want to go home? (yes/no)>')
 go_home = user_input.lower()
 if go_home == 'yes':
-     print('Ok, grab your coat and I\'ll take you home')
+     print("Ok, grab your coat and I'll take you home")
 else: 
-     print('Great let\'s order some tea and cake')
+     print("Great let's order some tea and cake")
 ```
 
 ### Method chaining
