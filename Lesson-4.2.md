@@ -4,15 +4,15 @@
 
 This lesson starts with the great news that YOU don't have to write all the code!
 
-In fact code to do common tasks in programming have probably already been written for you. This prewritten code is available to us in the form of *modules*.  
+In fact code to do common tasks in programming have probably already been written for you. This prewritten code is available to us in the form of *modules*
 
-An example of a module is `datetime` which has lots of code to help us deal with, well er, time and dates!
+An example of a module is `datetime` which has lots of code to help us deal with, well er, time and dates
 
-We just need to know how to import the module and then access the functions inside it.
+We just need to know how to import the module and then access the functions inside it
 
 ### Random
 
-Another useful module is the `random` module that lets us generate random numbers.
+Another useful module is the `random` module that lets us generate random numbers
 
 ```python
 import random # bring the prewritten random code into our code
@@ -20,17 +20,16 @@ import random # bring the prewritten random code into our code
 print(random.randint(1, 10))
 ```
 
-The `random` module has a method* in it called `randint` that produces a random whole number between two values you specify.
+The `random` module has a method* in it called `randint` that produces a random whole number between two values you specify
 
 ```python
 random.randint(start, stop)
 ``` 
 
-* method = a type of function. We don't need to worry about the difference here, suffice to say a method is like a function that is tied to a specific piece of code (in this case the `random` module).
+* A method is a type of function. We don't need to worry about the difference here, suffice to say a method is like a function that is tied to a specific piece of code (in this case the `random` module)
 
 ## Practical exercise
 * Create a number guessing game! 
 * The user has a pre-defined number of tries to guess a number between 1 and 10
 * Give the user relevant messaging whilst attempting to guess the number
 * HINT: You may need to use the `break` command to exit the loop
- 
