@@ -11,7 +11,6 @@ In a dictionary of dictionaries, the value associated with a key is just another
 <summary>Show code</summary>
 
 ```python
-
 simon = {
         'name': 'Simon',
         'likes': 'hobbits'
@@ -40,8 +39,9 @@ print( people['rani']['name'],'is very fond of', people['rani']['likes'] ) # pri
 
 <details closed>
 <summary>Show code</summary>
+
 ```python
-#  convert room data from list to dictionary, split command and use of len
+# convert room data from list to dictionary, split command and use of len
 
 from random import randint
 
