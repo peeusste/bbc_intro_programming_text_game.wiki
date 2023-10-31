@@ -2,7 +2,7 @@
 
 ### Summary
 
-Phew, we've come a long way. We looked at doing cool stuff with strings. We converted strings using the `upper()` and `lower()` methods and how we can  chain functions together using the `.` notation. 
+Phew, we've come a long way. We looked at doing cool stuff with strings. We converted strings using the `upper()` and `lower()` methods and how we can  chain functions together using the `.` notation
 ```python
 
 text = 'To RemOVe THe cOmMa, and cOlon: use the replace metHod - conVErt To lowEr cAse with .lower()' 
@@ -11,7 +11,8 @@ amend_text = text.replace(',','').replace(':','').lower()
 print(amend_text) # to remove the comma and colon use the replace method - convert to lower case with .lower()
 ```
 
-We define a function using the `def` keyword and return a value using the `return` keyword. Functions can also take parameters which are passed in between the parentheses. 
+We define a function using the `def` keyword and return a value using the `return` keyword. Functions can also take parameters which are passed in between the parentheses
+
 In the example below, we pass in the value 3 to the get_square function and the squared value gets returned.
 ```python
 # function definition with num as the single parameter
@@ -28,12 +29,12 @@ We also saw how we could use functions to tidy up code so it was more modular an
 
 ### Tidying up our game
 
-This time we are going to do some refactoring on our code and add a couple of small improvements.
+This time we are going to do some refactoring on our code and add a couple of small improvements
 * Convert all input to lowercase to stop any issues with case
 * Create a function to handle the description code.  Call it lookaround()
-* Make our random environment feature a bit more exciting by picking one of a few random pieces of text to display.
+* Make our random environment feature a bit more exciting by picking one of a few random pieces of text to display
 * Create a function to move us from room to room
-* Improve our error handling by providing a meaningful message if we pick a direction that doesn't exist.  (Hint: check the rooms keys using the 'in' keyword)
+* Improve our error handling by providing a meaningful message if we pick a direction that doesn't exist. (Hint: check the rooms keys using the 'in' keyword)
 
 <details closed>
 <summary>Reveal code</summary>
