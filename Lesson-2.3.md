@@ -15,9 +15,10 @@ We used `while` loops as a way of cycling through pieces of code
 ### Back to our game
 Let's bring loops and conditionals together in our developing code game.
 
-*Pay attention to the whitespace, and see what happens if you don't?*
 
 Building on the code you saved from lesson 1, can you write some code that continually asks for input and prints 3 different outputs depending on the input.  It should also have a default output for inputs it doesn't recognise.
+
+*Pay attention to the whitespace, and see what happens if you don't?*
 
 <details closed>
 <summary>Reveal code</summary>
