@@ -16,7 +16,9 @@ We used `while` loops as a way of cycling through pieces of code
 Let's bring loops and conditionals together in our developing code game.
 
 
-Building on the code you saved from lesson 1, can you write some code that continually asks for input and prints 3 different outputs depending on the input.  It should also have a default output for inputs it doesn't recognise.
+Building on the code you saved from lesson 1, can you write some code that continually asks for input and prints 3 different outputs depending on the input?
+
+It should also have a default output for inputs it doesn't recognise.
 
 *Pay attention to the whitespace, and see what happens if you don't?*
 
@@ -24,7 +26,7 @@ Building on the code you saved from lesson 1, can you write some code that conti
 <summary>Reveal code</summary>
 
 ```python
-# sequential order of instructions, input & output, loops and conditionals
+# Sequential order of instructions, input & output, loops and conditionals
 
 while True:
     myFirstVariable = input('What do you want to do >')
