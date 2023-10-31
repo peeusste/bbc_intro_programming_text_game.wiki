@@ -16,7 +16,7 @@ x = 4
 # this is another comment
 ```
 
-### Bringing it all together we get...
+### Making a start on our game
 
 Can you write some code to show the use of both input and output?
 
