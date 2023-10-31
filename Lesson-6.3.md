@@ -112,7 +112,7 @@ while True:
         look_around(current_room)
 
     else:
-        print('sorry, I don\'t know how to help you')
+        print("sorry, I don't know how to help you")
 ```
 </details>
 
