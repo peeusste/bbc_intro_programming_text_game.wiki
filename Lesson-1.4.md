@@ -18,7 +18,7 @@ x = 4
 
 ### Bringing it all together we get...
 
-Can you write some code to show the use of both input and output 
+Can you write some code to show the use of both input and output?
 
 <details closed>
 <summary>Reveal code</summary>
