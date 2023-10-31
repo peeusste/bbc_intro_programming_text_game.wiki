@@ -31,7 +31,7 @@ Some things to note about the example above.
 
 ### Getting data out of our dictionary
 
-In the same way we can access individual items in a list by specifying an index we can get a specific value from our dictionary by referencing its key.
+In the same way we can access individual items in a list by specifying an index we can get a specific value from our dictionary by referencing its key
 
 ```python
 myDict = {
