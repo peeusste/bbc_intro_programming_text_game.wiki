@@ -22,9 +22,10 @@ if user_input == 'go' or user_input == 'move':
 ### Developing our game
 
 Bringing together everything we have learnt let's take our code from lesson2 and write some lines to achieve the following:
-* create a list of rooms
-* create a variable that will be used as an index to show the room we are in.
-* in a loop look for the commands "move" or "go" and if so, increase the room index by 1.
+* Create a list of rooms
+* Create a variable that will be used as an index to show the room we are in.
+* In a loop look for the commands "move" or "go" and if so, increase the room index by 1
+* Include some code to handle commands we don't understand.
 * After we move, show which room we are in.
 * What happens when we move beyond the list of rooms, can you code a solution?
 
