@@ -11,6 +11,7 @@ In a dictionary of dictionaries, the value associated with a key is just another
 <summary>Show code</summary>
 
 ```python
+
 simon = {
         'name': 'Simon',
         'likes': 'hobbits'
