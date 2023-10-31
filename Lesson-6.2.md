@@ -28,7 +28,7 @@ say_hello(user_name)
 
 ### Refactoring code
 
-As you write code and explore the problem you are trying to solve, you may realise that you can turn distinct blocks of code into something that's reusable like a function.
+As you write code and explore the problem you are trying to solve, you may realise that you can turn distinct blocks of code into something that's reusable like a function
 
 For example, if you were asked to write a piece of code to calculate the area of a rectangle you might come up with something like this:
 ```python
