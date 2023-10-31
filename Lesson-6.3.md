@@ -11,9 +11,10 @@ amend_text = text.replace(',','').replace(':','').lower()
 print(amend_text) # to remove the comma and colon use the replace method - convert to lower case with .lower()
 ```
 
-We also how we could use functions to tidy up code so it was more modular and re-usable. This refactoring process becomes vital as our programs grow in size and complexity
+We also saw how we could use functions to tidy up code so it was more modular and re-usable. This refactoring process becomes vital as our programs grow in size and complexity
 
-We define a function using the `def` keyword and return a value using the `return` keyword. Functions can also take parameters which are passed in between the parentheses
+We define a function using the `def` keyword and return a value using the `return` keyword. Functions can also take parameters which are passed in between the parentheses. 
+In the example below, we pass in the value 3 to the get_square function and the squared value gets returned.
 ```python
 # function definition with num as the single parameter
 def get_square(num):
