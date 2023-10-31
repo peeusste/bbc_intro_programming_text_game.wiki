@@ -88,7 +88,7 @@ def move_room(r, direction):
         new_room = rooms[r][direction]
         print('moving you', direction)
     else:
-        print('you can\t go in that direction')
+        print("you can't go in that direction")
 
     look_around(new_room)
 
