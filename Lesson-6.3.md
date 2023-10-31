@@ -1,5 +1,20 @@
 ## Bringing it all together
 
+### Summary
+
+Phew. We've come a long way, we looked at doing cool stuff with strings. We converted strings using the `upper()` and `lower()` methods and how we can  chain functions together using the `.` notation. 
+```python
+
+text = 'To RemOVe THe cOmMa, and tHe cOlon: use the replace metHod - and conVErt To lowEr cAse with .lower()' 
+
+amend_text = text.replace(',','').replace(':','').lower()
+print(amend_text) # prints: to remove the comma and the colon use the replace method - and convert to lower case with .lower()
+```
+
+We also how we could use functions to tidy up code so it was more modular and re-usable. This refactoring process becomes vital as our programs grow in size and complexity
+
+We define a function using the `def` keyword and return a value using the `return` keyword. Functions can also take parameters which are passed in between the parentheses
+JIM TO FINISH
 
 ### Tidying up our game
 
