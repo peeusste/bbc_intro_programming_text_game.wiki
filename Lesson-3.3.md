@@ -11,7 +11,7 @@ while x < len(my_fruits):
    print('In my list I have', my_fruits [x])
    x = x + 1
 ```
-We also saw how you can make multiple comparisons in one `if` statement 
+We also saw how we can make multiple comparisons in one `if` statement 
 
 ```python
 user_input = input('What do you want to do >')
