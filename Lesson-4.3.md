@@ -39,7 +39,7 @@ print(random.randint(1, 10)) # print a random whole number between 1 and 10
 Add the following features to our game.
 * Create a small dictionary with some facts about you the player and display them at the start of the game.
 * Import the a module to generate random integers into our code.
-* Using the random integers module show some extra descriptive text (about 30% of the time)
+* Using the random integers module show some extra descriptive text about 30% of the time.
 
 
 <details closed>
