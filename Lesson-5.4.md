@@ -25,9 +25,9 @@ But what if we want to check if item exists in a list?   We can use the ```in```
 my_list = ['bike', 'car', 'boat']
 
 if 'car' in my_list:
-   print('I\'ve found it')
+   print("I've found it")
 else:
-   print('I couldn\'t find it')
+   print("I couldn't find it")
 ```
 
 We can also use ```in``` to check if a key exists in a dictionary...
