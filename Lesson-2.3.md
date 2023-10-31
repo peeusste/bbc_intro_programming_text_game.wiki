@@ -1,7 +1,7 @@
 ## Bringing it all together
 ### Summary
 We looked at booleans, making decisions and loops
-* `if`: Checks a condition and runs code if it's `True`
+* `if`: Checks a condition and runs code if the condition is `True`
 * `elif`: If the previous conditions aren't met, checks another condition
 * `else`: Runs a default block of code if no previous conditions are `True`
 * Only one block (from `if`, `elif`, or `else`) executes based on the first true condition
