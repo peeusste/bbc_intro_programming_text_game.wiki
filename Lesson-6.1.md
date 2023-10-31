@@ -22,7 +22,7 @@ Another powerful feature of Python (and of many programming languages generally)
 
 If, for example, we wanted to refresh my room, it might look something like `myRoom.clean().paintWalls("lilac").hang_curtains().addFurniture("sofa")`
 
-In Python, the `.`(dot) is like moving to the next step in refreshing our room. We start with our room, and then we keep adding tasks one after the other using the `.` notation to make our room go through to the next step
+In Python, the `.` (dot) is like moving to the next step in refreshing our room. We start with our room, and then we keep adding tasks one after the other using the `.` notation to make our room go through to the next step
 
 Consider another example where we want to remove punctuation marks from a string and then split it up into a list. We can do this in one line, rather than doing it line by line using method chaining
 
