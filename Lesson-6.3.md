@@ -84,7 +84,7 @@ def look_around(r):
 def move_room(r, direction):
     new_room = r
 
-    if dir in rooms[r]:
+    if direction in rooms[r]:
         new_room = rooms[r][direction]
         print('moving you', direction)
     else:
