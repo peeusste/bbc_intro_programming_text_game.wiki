@@ -16,11 +16,11 @@ x = 4
 # this is another comment
 ```
 
-### Back to our game
+### Bringing it all together we get...
 
-Bringing it all together we get...
+Can you write some code to show the use of both input and output 
 
-<details open>
+<details closed>
 <summary>Reveal code</summary>
 
 ```python
@@ -34,4 +34,4 @@ print('You typed - ', my_first_variable, ' - I don\'t know what to do about that
 </details>
 
 ---
-*You will need to SAVE this file at the end as code1.py*
+*We are going to build on this code each lesson, so you will need to SAVE this file at the end as code1.py*
