@@ -19,7 +19,18 @@ user_input = input('What do you want to do >')
 if user_input == 'go' or user_input == 'move':
     print('you move forwards')
 ```
-### Back to the game
+### Developing our game
+
+Bringing together everything we have learnt let's take our code from lesson2 and write some lines to achieve the following:
+* create a list of rooms
+* create a variable that will be used as an index to show the room we are in.
+* in a loop look for the commands "move" or "go" and if so, increase the room index by 1.
+* After we move, show which room we are in.
+* What happens when we move beyond the list of rooms, can you code a solution?
+
+<details closed>
+<summary>Reveal code</summary>
+
 ```python
 # introduce lists, indexes, increments, checking, more complex conditionals,
 
@@ -45,6 +56,7 @@ while True:
     else:
         print('sorry, I don\'t know how to help you')
 ```
+</details>
 
 ---
 *Don't forget to SAVE this file at the end as code3.py*
