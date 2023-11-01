@@ -1,5 +1,13 @@
 &#9654; [**Home**](https://github.com/peeusste/bbc_intro_programming_text_game/wiki)
 &#9657;	&#x25B9; &#9656;	&#x25B8;
+
+&#9655; | &#x25B7;
+
+
+
+<!--EndFragment-->
+</body>
+</html>
 <details open>
 <summary>Lesson 1</summary>
 
