@@ -65,7 +65,7 @@
 <details open>
 <summary>Lesson 6</summary>
 
-6.1 [More cools stuff with strings](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.1)
+6.1 [More cool stuff with strings](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.1)
 
 6.2 [Functions & Refactoring](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.2)
 
