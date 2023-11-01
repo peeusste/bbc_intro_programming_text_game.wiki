@@ -29,7 +29,7 @@ Can you write some code to show the use of both input and output?
 my_first_variable = input('What do you want to do? >')
 
 
-print('You typed - ', my_first_variable, ' - I don\'t know what to do about that')
+print('You typed - ', my_first_variable, " - I don't know what to do about that")
 ```
 </details>
 
