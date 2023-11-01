@@ -44,5 +44,6 @@ Remember to use the back button to return here!
 
 [Lesson1.1.py](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/Lesson1.1.py)
 
+[Ready, set, GO!](#rsg)
 
 </details>
