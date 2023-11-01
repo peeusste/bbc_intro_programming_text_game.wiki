@@ -5,7 +5,7 @@
 Phew, we've come a long way. We looked at doing cool stuff with strings. We converted strings using the `upper()` and `lower()` methods and how we can  chain functions together using the `.` notation
 ```python
 
-text = 'To RemOVe THe cOmMa, and cOlon: use the replace metHod - conVErt To lowEr cAse with .lower()' 
+text = 'TO REMOVE THE COMMA, AND COLON: USE THE REPLACE METHOD - CONVERT TO LOWER CASE WITH .LOWER()' 
 
 amend_text = text.replace(',','').replace(':','').lower()
 print(amend_text) # to remove the comma and colon use the replace method - convert to lower case with .lower()
