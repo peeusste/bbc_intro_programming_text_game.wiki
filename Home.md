@@ -1,82 +1,19 @@
-[Lesson 0 - Set up and getting started](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-0)
+# Programming for Non-Programmers Wiki Lessons
 
-<details open>
-<summary>Lesson 1</summary>
+This wiki contains the lessons where we will learn basic programming skills using Python
 
-1.1 [Printing to the screen](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.1)
+## How it works
 
-1.2 [Storing values in variables](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.2)
+Using the nav bar on the right hand side we will go through each lesson in turn
 
-1.3 [Getting input from the keyboard](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.3)
+At the end of each lesson section there is a very short coding challenge
 
-1.4 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1.4)
-</details>
+Have a go at the challenge and after compare your answer with the code in the corresponding [Lesson](https://github.com/peeusste/bbc_intro_programming_text_game/tree/main/Lessons) folder in GitHub
 
+If you get stuck then either ask (preferred so we can get an idea of the issues you are all having) or have a look at the answer. Please don't look at the code until you've had an attempt at the challenge
 
-<details open>
-<summary>Lesson 2</summary>
+At the end of each full lesson there is a summary and we will have a discussion about how that lesson relates to the code that's being developed in the text adventure game.
 
-2.1 [Making decisions](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.1)
+Start with [Lesson 0 - Set up and getting started](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-0)
 
-2.2 [Loops](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.2)
-
-2.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-2.3)
-
-</details>
-
-
-<details open>
-<summary>Lesson 3</summary>
-
-3.1 [Lists](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.1)
-
-3.2 [More decisions, compound conditionals](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.2)
-
-3.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.3)
-</details>
-
-
-<details open>
-<summary>Lesson 4</summary>
-
-4.1 [Dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.1)
-
-4.2 [Modules and Random](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.2)
-
-4.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-4.3)
-
-</details>
-
-<details open>
-<summary>Lesson 5</summary>
-
-5.1 [Dictionary of Dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.1)
-
-5.2 [Managing lists](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.2)
-
-5.3 [Playing with text](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.3)
-
-5.4 [Checking for data in your lists and dictionaries](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.4)
-
-5.5 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-5.5)
-
-</details>
-
-<details open>
-<summary>Lesson 6</summary>
-
-6.1 [More cool stuff with strings](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.1)
-
-6.2 [Functions & Refactoring](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.2)
-
-6.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.3)
-
-</details>
-
-<details open>
-<summary>Lesson 7</summary>
-</details>
-
-<details open>
-<summary>Lesson 8</summary>
-</details>
+**_Happy coding!_**
