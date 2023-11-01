@@ -1,4 +1,4 @@
-&#9655; | &#x25B7; [**Home**](https://github.com/peeusste/bbc_intro_programming_text_game/wiki)
+&#9655; [**Home**](https://github.com/peeusste/bbc_intro_programming_text_game/wiki)
 
 
 
