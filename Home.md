@@ -1,6 +1,6 @@
 # Programming for Non-Programmers Wiki Lessons
 
-This wiki contains the lessons where we will learn basic programming skills using Python
+This wiki contains the lessons where we will learn basic programming skills using Python.
 
 ### Structure of this course
 
@@ -13,7 +13,7 @@ Then there will be some examples for you to try on your own.
 
 Finally, we will recap the concepts introduced in the lesson, set a challenge and then add to and build our own Text Adventure Game.  
 
-Have a go at every challenge and afterwards compare your answer with the code in the corresponding [Lesson](https://github.com/peeusste/bbc_intro_programming_text_game/tree/main/Lessons) folder in GitHub
+Have a go at every challenge and afterwards compare your answer with the code in the corresponding [Lesson](https://github.com/peeusste/bbc_intro_programming_text_game/tree/main/Lessons) folder in GitHub.
 
 Don't worry if your code differs a bit. There are many ways to achieve something in code. There is not always a single correct answer.
 
@@ -24,11 +24,11 @@ You'll need to make sure you save your progress at the end of every lesson.
 ### Python and other programming languages
 There are many different programming languages available and used in the BBC. This course has chosen Python as it a) a good language to start with and b) very commonly supported.
 
-Python is a popular programming language known for its simplicity and readability, making it especially friendly for those learning to program for the first time
+Python is a popular programming language known for its simplicity and readability, making it especially friendly for those learning to program for the first time.
 
-It is versatile, used in various applications ranging from web development and data analysis to artificial intelligence and scientific computing
+It is versatile, used in various applications ranging from web development and data analysis to artificial intelligence and scientific computing.
 
-With a vast community and extensive libraries, Python allows developers to create solutions efficiently and effectively for diverse problems and industries
+With a vast community and extensive libraries, Python allows developers to create solutions efficiently and effectively for diverse problems and industries.
 
 We will discuss other programming languages along the way and why you might choose one over the other.
 
