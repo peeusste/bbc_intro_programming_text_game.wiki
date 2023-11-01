@@ -33,5 +33,7 @@ You will soon learn that there are many different ways to do things in Python (a
 * Print your favourite fruit along with a reason why
 * Print out a string that contains an apostrophe
 
-<a href="" target="_blank"  rel="noopener">Hello, world!</a>
-[link](http://example.com/){:target="_blank"}
+<details closed>
+<summary>Reveal link to challenge code</summary>
+[Lesson1.1.py](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/Lesson1.1.py)
+</details>
