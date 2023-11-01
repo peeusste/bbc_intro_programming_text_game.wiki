@@ -30,11 +30,11 @@ We also saw how we could use functions to tidy up code so it was more modular an
 ### Tidying up our game
 
 Let's put this knowledge to use in our game. We are going to do some refactoring on our code and add a couple of small improvements.
-* Convert all input to lowercase to stop any issues with case
-* Create a function to handle the description code.  Call it lookaround()
-* Make our random environment feature a bit more exciting by picking one of a few random pieces of text to display
-* Create a function to move us from room to room
-* Improve our error handling by providing a meaningful message if we pick a direction that doesn't exist. (Hint: check the rooms keys using the 'in' keyword)
+* Convert all input to lowercase to stop any issues with case.
+* Create a function to handle the description code.  Call it ```look_around()```.
+* Make our random environment feature a bit more exciting by picking one of a few random pieces of text to display.
+* Create a function to move us from room to room.  Call it ```move_room()```. This will need to take 2 parameters, the first is current room we are in and the second the direction we wish to move in.
+* Improve our error handling by providing a meaningful message if we pick a direction that doesn't exist. (Hint: check the rooms keys using the 'in' keyword).
 
 <details closed>
 <summary>Reveal code</summary>
