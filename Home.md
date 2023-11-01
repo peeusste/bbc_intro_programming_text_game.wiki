@@ -36,28 +36,28 @@ This course is about giving you a general introduction to programming rather tha
 
 ### Our programming environment
 
-Like programming languages there are many different editors and programming environments you can choose to use.  We are going to use the following for the start of this course...
+Like programming languages there are many different editors and programming environments you can choose to use. We are going to use the following online editor for the start of this course...
 
-[https://www.online-python.com/](https://www.online-python.com/)
+[online-python.com](https://www.online-python.com/)
 
-The editor has two windows, the top one is where you paste or write your code and the lower one shows the output.  You click on the run button to see your code in action.  You will need to clear the example code in the top window when you first open it.
+The editor has two windows, the top one is where you paste or write your code and the lower one shows the output. You click on the run button to see your code in action. You will need to clear the example code in the top window when you first open it.
 
 ### Setting up your screen
-It might help you in this course to spend 5 minutes setting up your screen.  If you are able to use dual screens, then have this wiki open on one and your [online editor](https://www.online-python.com/) on the other.  If you only have one screen, arrange the two windows so you can access them both on one screen.
+It might help you in this course to spend 5 minutes setting up your screen. If you are able to use dual screens, then have this wiki open on one and your [online editor](https://www.online-python.com/) on the other. If you only have one screen, arrange the two windows so you can access them both on one screen.
 
 ### A short note about version numbers
 In this course, we'll be using Python 3, as it is the current and future implementation of Python.
 
-You can check the version of Python you are using by opening a text window (windows) or a console (mac) and typing...
+You can check the version of Python you are using by opening a text window (Windows) or a console (Mac) and typing...
 
 ```python
 python3 -V
 ```
 
-If you get an error, let us know before we get any further.
+If you get an error, let us know before we go any further.
 
 ### Finally, finally...
 
-If you are unsure now or at any point do ask for help.  We welcome the asking questions at any point and there are folks around to help you if you get stuck.  Try it now and put your hand up and ask the person taking this course, what they had for breakfast...
+If you are unsure now or at any point do ask for help. We welcome the asking of questions at any point and there are folks around to help you if you get stuck. Try it now and put your hand up and ask the person taking this course, what they had for breakfast...
 
 **_Let the code times begin_**
