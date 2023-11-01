@@ -16,4 +16,4 @@ At the end of each full lesson there is a summary and we will have a discussion 
 
 Start with [Lesson 0 - Set up and getting started](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-0)
 
-**_Happy coding!_**
+**_Let the code times begin_**
