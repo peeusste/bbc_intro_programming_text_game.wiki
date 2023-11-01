@@ -19,7 +19,7 @@ print('this won't work')
 print('this won\'t fail')
 ```
 
-To get round having to esacape apostrophes we can just use double quotes
+To get round having to esacaped apostrophes we can just use double quotes
 
 ```python
 print("this won't fail either")
