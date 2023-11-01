@@ -27,14 +27,14 @@ print("this won't fail either")
 
 You will soon learn that there are many different ways to do things in Python (and other programming languages).  There is not always a single right way. The most important thing is to be consistent once you make a choice.
 
-## Challenge
+## Challenge 
 * Now have a go at printing some other messages. Why not...
 
 * Print your favourite fruit along with a reason why
 * Print out a string that contains an apostrophe
 
 
-## Solution to challenge(#sol)
+## Solution
 <details closed>
 <summary>Reveal link to challenge code</summary>
 <br>
