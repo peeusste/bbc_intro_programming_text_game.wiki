@@ -29,7 +29,7 @@ We also saw how we could use functions to tidy up code so it was more modular an
 
 ### Tidying up our game
 
-This time we are going to do some refactoring on our code and add a couple of small improvements
+Let's put this knowledge to use in our game. We are going to do some refactoring on our code and add a couple of small improvements.
 * Convert all input to lowercase to stop any issues with case
 * Create a function to handle the description code.  Call it lookaround()
 * Make our random environment feature a bit more exciting by picking one of a few random pieces of text to display
