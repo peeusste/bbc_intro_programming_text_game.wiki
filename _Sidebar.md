@@ -1,5 +1,5 @@
-&#9654;[**Home**](https://github.com/peeusste/bbc_intro_programming_text_game/wiki)
-
+&#9654; [**Home**](https://github.com/peeusste/bbc_intro_programming_text_game/wiki)
+&#9657;	&#x25B9; &#9656;	&#x25B8;
 <details open>
 <summary>Lesson 1</summary>
 
