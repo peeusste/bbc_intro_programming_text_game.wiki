@@ -2,7 +2,15 @@
 
 This wiki contains the lessons where we will learn basic programming skills using Python
 
-## How it works
+## What is Python?
+
+Python is a popular programming language known for its simplicity and readability, making it especially friendly for those learning a programming language for the first time
+
+It is versatile, used in various applications ranging from web development and data analysis to artificial intelligence and scientific computing
+
+With a vast community and extensive libraries, Python allows developers to create solutions efficiently and effectively for diverse problems and industries
+
+## How this course works
 
 Using the nav bar on the right hand side we will go through each lesson in turn
 
