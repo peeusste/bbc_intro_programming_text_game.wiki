@@ -34,7 +34,7 @@ You will soon learn that there are many different ways to do things in Python (a
 * Print out a string that contains an apostrophe
 
 
-## Answer to challenge
+## Suggest solution to challenge
 <details closed>
 <summary>Reveal link to challenge code</summary>
 <br>
