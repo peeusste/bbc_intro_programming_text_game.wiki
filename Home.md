@@ -12,7 +12,7 @@ Have a go at the challenge and after compare your answer with the code in the co
 
 If you get stuck then either ask (preferred so we can get an idea of the issues you are all having) or have a look at the answer. Please don't look at the code until you've had an attempt at the challenge
 
-At the end of each full lesson there is a summary and we will have a discussion about how that lesson relates to the code that's being developed in the text adventure game.
+At the end of each full lesson there is a summary and we will have a discussion about how that lesson relates to the code that's being developed in the text adventure game
 
 Start with [Lesson 0 - Set up and getting started](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-0)
 
