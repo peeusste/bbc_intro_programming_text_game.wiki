@@ -4,7 +4,7 @@ This wiki contains the lessons where we will learn basic programming skills usin
 
 ## What is Python?
 
-Python is a popular programming language known for its simplicity and readability, making it especially friendly for those learning a programming language for the first time
+Python is a popular programming language known for its simplicity and readability, making it especially friendly for those learning to program for the first time
 
 It is versatile, used in various applications ranging from web development and data analysis to artificial intelligence and scientific computing
 
