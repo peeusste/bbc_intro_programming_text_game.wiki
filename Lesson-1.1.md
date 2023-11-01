@@ -38,7 +38,7 @@ You will soon learn that there are many different ways to do things in Python (a
 <details closed>
 <summary>Reveal link to challenge code</summary>
 <br>
-<br>
+
 [Lesson1.1.py](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/Lesson1.1.py)
 
 
