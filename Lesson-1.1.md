@@ -36,13 +36,13 @@ You will soon learn that there are many different ways to do things in Python (a
 
 ## Solution
 <details closed>
-<summary>Reveal link to challenge code</summary>
+<summary>Reveal link to the solution</summary>
 <br>
 
 Remember to use the back button to return here!
 <br>
 
-[Lesson1.1.py](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/1.1Lesson.py)
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/1.1Lesson.py)
 
 
 </details>
