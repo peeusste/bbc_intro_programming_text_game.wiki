@@ -22,7 +22,7 @@ If you get stuck then either ask (preferred, so we can get an idea of the issues
 You'll need to make sure you save your progress at the end of every lesson.
 
 ### Python and other programming languages
-There are many different programming languages available and used in the BBC. This course has chosen Python as it a) a good language to start with and b) very commonly supported.
+There are many different programming languages available and used in the BBC. This course has chosen Python as it a good language to start with and very commonly supported.
 
 Python is a popular programming language known for its simplicity and readability, making it especially friendly for those learning to program for the first time.
 
