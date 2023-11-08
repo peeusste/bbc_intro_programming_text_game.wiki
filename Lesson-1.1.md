@@ -19,7 +19,7 @@ print('this won't work')
 print('this won\'t fail')
 ```
 
-To get round having to esacape apostrophes we can just use double quotes
+To get round having to escape apostrophes we can just use double quotes
 
 ```python
 print("this won't fail either")
@@ -42,7 +42,7 @@ You will soon learn that there are many different ways to do things in Python (a
 Remember to use the back button to return here!
 <br>
 
-[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/1.1Lesson.py)
+[Suggested solution here](blob/main/Lessons/1.1Lesson.py)
 
 
 </details>
