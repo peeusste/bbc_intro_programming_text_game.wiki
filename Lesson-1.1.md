@@ -42,7 +42,7 @@ You will soon learn that there are many different ways to do things in Python (a
 Remember to use the back button to return here!
 <br>
 
-[Suggested solution here](blob/main/Lessons/1.1Lesson.py)
+[Suggested solution here](/main/Lessons/1.1Lesson.py)
 
 
 </details>
