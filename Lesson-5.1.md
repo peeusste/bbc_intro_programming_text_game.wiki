@@ -46,3 +46,16 @@ This is quite a complex step forward so spend some time understanding this and r
 * Create a similar structure to the one above but personalise it. (Try to do it from scratch and build/test/run as you go)
 * It could be your friends and family, or characters in your favourite Netflix series
 * Print some of the details to the screen
+
+## Solution
+<details closed>
+<summary>Reveal link to the solution</summary>
+<br>
+
+Remember to use the back button to return here!
+<br>
+
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/5.1Lesson.py)
+
+
+</details>
