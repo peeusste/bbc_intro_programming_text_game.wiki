@@ -49,3 +49,16 @@ while True:
 ## Challenge
 * Create a countdown timer that counts down from a specified number entered by the user until it reaches zero
 * Use appropriate messaging, like at a rocket launching!
+
+## Solution
+<details closed>
+<summary>Reveal link to the solution</summary>
+<br>
+
+Remember to use the back button to return here!
+<br>
+
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/2.2Lesson.py)
+
+
+</details>
