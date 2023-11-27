@@ -48,3 +48,16 @@ print (my_fruits)
 * Print out the films and their corresponding ratings
 * The films are "Citizen Kane", "The Matrix", "The Godfather" and "The Shawshank Redemption"
 * HINT: Create an empty list to store the ratings in 
+
+## Solution
+<details closed>
+<summary>Reveal link to the solution</summary>
+<br>
+
+Remember to use the back button to return here!
+<br>
+
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/3.1Lesson.py)
+
+
+</details>
