@@ -77,3 +77,16 @@ print(persons_name, 'is', age, 'years old')
 ## Challenge
 * Create two variables for two people's names and two for their ages. Assign them some values
 * Print out their names, ages and combined age
+
+## Solution
+<details closed>
+<summary>Reveal link to the solution</summary>
+<br>
+
+Remember to use the back button to return here!
+<br>
+
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/1.2Lesson.py)
+
+
+</details>
