@@ -1,6 +1,6 @@
 ## Finding and checking for data in your list or dictionary
 
-We know we can display a list item by it's index...
+We know we can display a list item by its index...
 
 ```python
 my_list = ['bike', 'car', 'boat']
