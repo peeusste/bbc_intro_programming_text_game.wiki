@@ -30,3 +30,16 @@ Python has a whole load of built-in methods that you can use on strings such as 
 * Print out the list of words
 * Count and print the number of words in the quote
 * Print out the first word and the last word
+
+## Solution
+<details closed>
+<summary>Reveal link to the solution</summary>
+<br>
+
+Remember to use the back button to return here!
+<br>
+
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/5.3Lesson.py)
+
+
+</details>
