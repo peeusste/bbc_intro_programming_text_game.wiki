@@ -1,4 +1,4 @@
-# Programming for Non-Programmers Wiki Lessons
+# Programming for non-programmers wiki lessons
 
 This wiki contains the lessons where we will learn basic programming skills using Python.
 
