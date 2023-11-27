@@ -61,3 +61,16 @@ Method chaining can make the code more readable by reducing the need for tempora
 ```
 secret_message = 'H$ll^,#&h£s#£s#%#gr$%&#py&h^n#c^urs$#%nd#I#%m#l$%rn£ng#%#l^&'
 ```
+
+## Solution
+<details closed>
+<summary>Reveal link to the solution</summary>
+<br>
+
+Remember to use the back button to return here!
+<br>
+
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/6.1Lesson.py)
+
+
+</details>
