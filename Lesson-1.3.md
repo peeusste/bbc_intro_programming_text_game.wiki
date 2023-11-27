@@ -32,3 +32,16 @@ print('You are', age, 'years old!')
 
 Extra challenge
 * Prompt the user to enter three numbers. Then, output the sum of the three numbers
+
+## Solution
+<details closed>
+<summary>Reveal link to the solution</summary>
+<br>
+
+Remember to use the back button to return here!
+<br>
+
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/1.3Lesson.py)
+
+
+</details>
