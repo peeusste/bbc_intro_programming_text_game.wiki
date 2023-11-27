@@ -52,4 +52,15 @@ Here is a list of commons conditions which can be combined with the `if` stateme
 * Set a predefined password
 * Prompt the user to enter a password 
 * If they enter the wrong password display an error message. If it's correct then display a success message
+## Solution
+<details closed>
+<summary>Reveal link to the solution</summary>
+<br>
 
+Remember to use the back button to return here!
+<br>
+
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/2.1Lesson.py)
+
+
+</details>
