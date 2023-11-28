@@ -58,5 +58,23 @@ You could use this data as a starting point but feel free to make up your own
 ```python
 # Initial names and roles data
 
-roles = {"Alicia": "Software Engineer", "Sven": "Designer", "Charlie": "Manager", "Rani": "Business Analyst"}
+roles = {
+    "Alicia": "Software Engineer", 
+    "Sven": "Designer", 
+    "Charlie": "Manager", 
+    "Rani": "Business Analyst"
+    }
 ```
+
+## Solution
+<details closed>
+<summary>Reveal link to the solution</summary>
+<br>
+
+Remember to use the back button to return here!
+<br>
+
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/5.4Lesson.py)
+
+
+</details>
