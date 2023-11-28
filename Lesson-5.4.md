@@ -45,3 +45,16 @@ if fruit in my_dict:
 else:
    print( 'Could not find', fruit, 'in the dictionary')
 ```
+
+## Challenge
+From a given dictionary containing a name and associated with job role, write a Python program that performs the following:
+
+Search for a Name: Prompt the user to enter a name. Check if this name exists in the list of names. If the name exists, retrieve and display the person's role from the dictionary. 
+
+If the name does not exist in the list, display a message indicating that the name was not found.
+You could use this data as a starting point but feel free to make your own
+```python
+# Initial names and roles data
+
+roles = {"Alicia": "Software Engineer", "Sven": "Designer", "Charlie": "Manager", "Rani": "Business Analyst"}
+```
