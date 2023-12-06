@@ -30,7 +30,7 @@ while i < stop_value:
   print("Number:",i)
   i +=1 # Note the shorthand way of writing i = i + 1
 ```
-**Sidenote**: You can use the break statement to exit a loop at any time
+**Sidenote**: You can use the ```break``` statement to exit a loop at any time
 ```python
 # This program will keep asking the user for input until they type "exit"
 while True:
