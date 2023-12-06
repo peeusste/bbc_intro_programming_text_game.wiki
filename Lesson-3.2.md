@@ -5,7 +5,7 @@ We already know how to make decisions in our code using a conditional statement.
 ```python
 x = 5
 y = 10
-if x > y then:
+if x > y:
     print('x is bigger than y')
 ```
 
