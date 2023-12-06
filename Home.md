@@ -42,6 +42,8 @@ Like programming languages there are many different editors and programming envi
 
 The editor has two windows, the top one is where you paste or write your code and the lower one shows the output. You click on the run button to see your code in action. You will need to clear the example code in the top window when you first open it.
 
+Why not try running the code that's in the online editor now and see what happens?
+
 ### Setting up your screen
 It might help you in this course to spend 5 minutes setting up your screen. If you are able to use dual screens, then have this wiki open on one and your [online editor](https://www.online-python.com/) on the other. If you only have one screen, arrange the two windows so you can access them both on one screen.
 
