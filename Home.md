@@ -9,7 +9,7 @@ As we go through this course, we are going to build an example of a classic Text
 We have broken the course down into various lessons.  Using the nav bar on the right hand side we will go through each lesson in turn. 
 In each lesson we will introduce some new concepts which you are welcome to try as we go.  You can cut and paste all the examples into our [online editor](https://www.online-python.com/).
 
-Then there will be some examples for you to try on your own.
+Then there will be some examples and challenges for you to try on your own.
 
 Finally, we will recap the concepts introduced in the lesson, set a challenge and then add to and build our own Text Adventure Game.  
 
