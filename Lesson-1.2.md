@@ -22,9 +22,9 @@ You can even ask Python what the type of a variable is by (not unsurprisingly) u
 any_string = "This is a string"
 print(type(any_string))
 ```
-You can use 'single quotes' or "double quotes" to denote strings. 
+You can use 'single quotes' or "double quotes" to denote strings
 
-You can change the value of variables (and the type).
+You can change the value of variables (and the type)
 
 ```python
 x = 4
