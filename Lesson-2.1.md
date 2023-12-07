@@ -32,7 +32,7 @@ If we wanted to check if the previous conditions was not true but meets some oth
 
 ```python
 # Test with x=1 and x=5; then x=3
-x = int(input('Enter a number:')) 
+x = int(input("Enter a number:")) 
 if x > 3:
    print("x is a number greater than 3")
 elif x < 3: 
@@ -43,13 +43,13 @@ Finally, the `else` keyword catches everything else:
 
 ```python
 # Try x=3 now
-x = int(input('Enter a number:')) 
+x = int(input("Enter a number:")) 
 if x > 3:
    print("x is a number greater than 3")
 elif x < 3: 
-    print("x must be less than 3!")
+    print("x is a number less than 3")
 else:
-    print("x is equal to 3")
+    print("x must be equal to 3!")
 
 ``` 
 
