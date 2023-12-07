@@ -31,7 +31,7 @@ if x > 3:
 If we wanted to check if the previous conditions was not true but meets some other condition we can use `elif`
 
 ```python
-# Try x=1 and x=5; then x=3
+# Test with x=1 and x=5; then x=3
 x = int(input('Enter a number:')) 
 if x > 3:
    print("x is a number greater than 3")
