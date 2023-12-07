@@ -9,7 +9,7 @@ We looked at booleans, making decisions and loops
 We used `while` loops as a way of cycling through pieces of code
 * `while`: Repeatedly executes code based on a condition usually referencing a variable
 * Condition: If `True`, the loop continues; if `False`, the loop stops
-* Inside the loop: To ensure the loop stops the variable used in the `while` condition should at some point be modified so the condition evaluates to `False` 
+* Inside the loop: To ensure the loop stops, the variable used in the `while` condition should at some point be modified so the condition evaluates to `False` 
 * Caution: Watch out for unintentional infinite loops
 
 ### Back to our game
