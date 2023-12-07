@@ -28,7 +28,9 @@ x = 5
 if x > 3:
    print("x is a number greater than 3")
 ``` 
-If we wanted to check if the previous conditions was not true but meets some other condition we can use `elif`. ```python
+If we wanted to check if the previous conditions was not true but meets some other condition we can use `elif`
+
+```python
 # Try x=1 and x=5; then x=3
 x = int(input('Enter a number:')) 
 if x > 3:
@@ -37,10 +39,10 @@ elif x<3:
     print("x must be less than 3!")
 ``` 
 
-Finally, the `else` keyword catches everything else
+Finally, the `else` keyword catches everything else:
 
 ```python
-# Try x=1 and x=5; then x=3
+# Try x=3 now
 x = int(input('Enter a number:')) 
 if x > 3:
    print("x is a number greater than 3")
