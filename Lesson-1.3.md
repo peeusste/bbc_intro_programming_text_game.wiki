@@ -4,13 +4,13 @@ In this example, name is assigned whatever text the user inputs. This will alway
 ```python
 print('Enter your name:')
 name = input()
-print('Hello, ' + name)
+print('Hello', name)
 ```
 
 You can also write this as
 ```python
 name = input('Enter your name:')
-print('Hello, ' + name)
+print('Hello', name)
 ```
 
 To read a number from the keyboard you need to convert it to an integer (written as `int` in Python) before using it
