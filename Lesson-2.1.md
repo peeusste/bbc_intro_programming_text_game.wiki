@@ -35,7 +35,7 @@ If we wanted to check if the previous conditions was not true but meets some oth
 x = int(input('Enter a number:')) 
 if x > 3:
    print("x is a number greater than 3")
-elif x<3: 
+elif x < 3: 
     print("x must be less than 3!")
 ``` 
 
@@ -46,7 +46,7 @@ Finally, the `else` keyword catches everything else:
 x = int(input('Enter a number:')) 
 if x > 3:
    print("x is a number greater than 3")
-elif x<3: 
+elif x < 3: 
     print("x must be less than 3!")
 else:
     print("x is equal to 3")
