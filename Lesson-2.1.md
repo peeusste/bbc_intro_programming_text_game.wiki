@@ -63,7 +63,7 @@ else:
 ``` 
 
 
-Here is a list of commons conditional operators which can be combined with the `if` statement
+Here is a list of common conditional operators which can be combined with the `if` statement
 
 * Equals: `a == b`
 * Not Equals: `a != b`
