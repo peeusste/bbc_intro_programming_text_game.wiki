@@ -13,7 +13,8 @@ if car_is_broken == True:
 
 ***
 
-Note: The use of whitespace here is very Python specific. Other languages have different conventions and rules. 
+*Nerdy sidenote*
+The use of whitespace here is very Python specific. Other languages have different conventions and rules. 
 
 You can use spaces or tabs but spaces are preferred after the initial ```if``` statement (just be consistent). You'll get an error if you miss spaces/tabs out (try this and see the error).
 
