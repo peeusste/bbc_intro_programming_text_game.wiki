@@ -10,11 +10,16 @@ car_is_broken = True
 if car_is_broken == True: 
     print("I am taking the bus!")
 ```
-Note: The use of whitespace is very Python specific and other languages have different conventions and rules. You can use spaces or tabs but spaces are preferred - just be consistent) after the initial ```if``` statement. This is important. You'll get an error if you miss it out (try this and see the error)
 
-Also, note that case is important. Keywords like ```if``` have to be lowercase. ```True``` and ```False``` are *values* (built-in constants, in fact).  These have to have an initial capital. Again, see what errors you get if you break these rules
+***
 
-Just as in English we don't need to say "if the car is broken is true", we can just write
+Note: The use of whitespace is very Python specific and other languages have different conventions and rules. You can use spaces or tabs but spaces are preferred - just be consistent) after the initial ```if``` statement. This is important. You'll get an error if you miss it out (try this and see the error).
+
+Also, note that case is important. Keywords like ```if``` have to be lowercase. ```True``` and ```False``` are *values* (built-in constants, in fact).  These have to have an initial capital. Again, see what errors you get if you break these rules.
+
+***
+
+Just as in English we don't need to say "if the car is broken is true", we can just write:
 ```python
 car_is_broken = True
 if car_is_broken: 
