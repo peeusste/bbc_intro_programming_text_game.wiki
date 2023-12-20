@@ -1,10 +1,10 @@
 ## Loops
 
-Loops are a common programming structure that keep repeating statements or code until certain conditions are met.
+Loops are a common programming structure that keep repeating statements or code until certain conditions are met
 
-We will be looking at a `while` loop.
+We will be looking at a `while` loop
 
-With `while` loops we can execute a set of statements as long as a condition is `True`.
+With `while` loops we can execute a set of statements as long as a condition is `True`
 
 ```python
 x = 1
