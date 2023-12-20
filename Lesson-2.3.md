@@ -29,16 +29,16 @@ It should also have a default output for inputs it doesn't recognise.
 # Sequential order of instructions, input & output, loops and conditionals
 
 while True:
-    myFirstVariable = input('What do you want to do >')
+    user_response = input('What do you want to do >')
 
-    if myFirstVariable == 'help':
+    if user_response == 'help':
         print('Let me try to help you')
-    elif myFirstVariable == 'sing':
+    elif user_response == 'sing':
         print('La la de da')
     elif myFirstVariable == 'order pizza':
         print("Spicy American is on its way")
     else:
-        print("You typed - ", myFirstVariable, " - I don't know what to do about that")
+        print("You typed - ", user_response, " - I don't know what to do about that")
 ```
 </details>
 
