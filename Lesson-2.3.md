@@ -36,7 +36,7 @@ while True:
     elif myFirstVariable == 'sing':
         print('La la de da')
     elif myFirstVariable == 'order pizza':
-        print("Spicy American is on it's way")
+        print("Spicy American is on its way")
     else:
         print("You typed - ", myFirstVariable, " - I don't know what to do about that")
 ```
