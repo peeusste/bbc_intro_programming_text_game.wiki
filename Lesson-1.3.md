@@ -24,7 +24,7 @@ A more compact way of writing this is just to convert the input at the same time
 ```python
 age = int(input('Enter your age:'))
 print('Today, you are', age, 'years old!')
-print('In a year\'s time, you will be', age+1 , 'years old!')
+print('In a year\'s time, you will be', age + 1 , 'years old!')
 ```
 
 ## Challenge
