@@ -7,7 +7,7 @@ This wiki contains the lessons where we will learn basic programming skills usin
 As we go through this course, we are going to build an example of a classic Text Adventure Game.  (Let's look at the demo).  Hopefully you can have some fun with this as we go along and add your own descriptions and text.
 
 We have broken the course down into various lessons.  Using the nav bar on the right hand side we will go through each lesson in turn. 
-In each lesson we will introduce some new concepts which you are welcome to try as we go.  You can cut and paste all the examples into our [online editor](https://www.online-python.com/).
+In each lesson we will introduce some new concepts which you are welcome to try as we go.  You can cut and paste all the examples into an online editor - which we will look at in a bit.
 
 Then there will be some examples and challenges for you to try on your own.
 
