@@ -24,7 +24,7 @@ while i < 15:
 
 Loops become really powerful when they are controlled by external factors such as user input
 ```python
-stop_value=int(input("How many numbers shall I print"))
+stop_value = int(input("How many numbers shall I print"))
 i = 0
 while i < stop_value:
   print("Number:",i)
