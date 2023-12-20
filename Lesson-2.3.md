@@ -13,7 +13,7 @@ We used `while` loops as a way of cycling through pieces of code
 * Caution: Watch out for unintentional infinite loops
 
 ### Back to our game
-Let's bring loops and conditionals together in our developing code game.
+Let's bring loops and conditionals together in our text game.
 
 
 Building on the code you saved from lesson 1, can you write some code that continually asks for input and prints 3 different outputs depending on the input?
