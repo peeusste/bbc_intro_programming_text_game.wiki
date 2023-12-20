@@ -45,7 +45,7 @@ The editor has two windows, the top one is where you paste or write your code an
 Why not try running the code that's in the online editor now and see what happens?
 
 ### Setting up your screen
-It might help you in this course to spend 5 minutes setting up your screen. If you are able to use dual screens, then have this wiki open on one and your [online editor](https://www.online-python.com/) on the other. If you only have one screen, arrange the two windows so you can access them both on one screen.
+It might help you in this course to spend 5 minutes setting up your screen. Our suggestion is to arrange a browser with 2 tabs and zoom.  On the browser you'll want this wiki open on one tab and your [online editor](https://www.online-python.com/) on the other.
 
 ### A short note about version numbers
 In this course, we'll be using Python 3, as it is the current and future implementation of Python.
