@@ -40,6 +40,8 @@
 </details>
 
 
+[Lesson 1-3 Recap](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1-3-recap)
+
 <details open>
 <summary>Lesson 4</summary>
 
