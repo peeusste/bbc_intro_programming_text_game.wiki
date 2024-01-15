@@ -54,6 +54,9 @@ The condition in the `while` condition is tested. If it is not met then the code
 ![pfnp-loop](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/a531895e-fe32-49e5-8265-6475c91b93f5)
 
 ## Lists
+
+You can use lists to store multiple items in a single variable. In the following example, we declare a list of vehicles and then use `append` to add another one. We then loop through the list printing out the ways to travel.
+
 ```python
 vehicles = ["car", "bus", "train"]
 vehicles.append("bike")
