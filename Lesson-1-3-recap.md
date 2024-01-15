@@ -50,5 +50,23 @@ With an IF statement, you test the statements in order.  IF the first condition 
 Test the condition in the WHILE condition.  If it is not met then do the loop code and repeat.  Keep repeating the code until the WHILE condition is met.  Or you run out of power...
 
 ![pfnp-loop](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/a531895e-fe32-49e5-8265-6475c91b93f5)
+
 # Lists
+```python
+vehicles = ["car", "bus", "train"]
+vehicles.append("bike")
+vehicle_count = 0
+
+while vehicle_count < len(vehicles):
+   print('Ways to travel', vehicle [vehicle_count])
+   vehicle_count= vehicle_count + 1
+```
+```python
+We also saw how we can make multiple comparisons in one if statement
+
+user_input = input('What do you want to do >')
+
+if user_input == 'go' or user_input == 'move':
+    print('you move forwards')
+```
 
