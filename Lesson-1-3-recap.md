@@ -19,33 +19,35 @@ print('My favourite cake is', cake)
 ## Variables
 
 ```python
-name = 'shani'
+name = 'Shani'
 print(name)
-name = 'fred'
+name = 'Fred'
 print(name)
 ```
 ```python
-age = 34
-print('Simon is', age, 'years old') #really?
-age = age +20
-print('Simon is', age, 'years old') # more like it
+simons_age = 34
+print('Simon is', simons_age, 'years old') # really?
+simons_age = simons_age + 20
+print('Simon is', simons_age, 'years old') # more like it
 ```
 
 ## Decisions/Conditionals
 
 ```python
+number = int(input('Enter a number:'))
 if number < 1: 
-   print('a negative number')
+   print('A negative number')
 elif number > 1:
-   print('a positive number')
+   print('A positive number')
 else:
-   print('zero')
+   print('Zero')
 ```
 
 With an IF statement, you test the statements in order.  IF the first condition is met then do the code below it.  If not then try the next ELIF and repeat for any more ELIF statements.  If neither the IF condition or any ELIF condtions are met then do the ELSE code. 
 
 
 ![pfnp-if_then](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/cd31a90f-3d46-4a59-8508-928ae963a5af)
+
 ## Loops
 Test the condition in the WHILE condition.  If it is not met then do the loop code and repeat.  Keep repeating the code until the WHILE condition is met.  Or you run out of power...
 
