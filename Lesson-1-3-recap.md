@@ -1,22 +1,22 @@
-# Printing & Keyboard input
+## Printing & keyboard input
 
 ```python
 print('Hello, World!')
 ```
 
 ```python
-print("You can use double or single quotes - be consistent")
+print("You can use double or single quotes - but be consistent")
 ```
 
 ```python
-print("You can print an apostrophe like ' this")
-print('You can also print an apostrophe like \' this')
+print("You can print an apostrophe like ' this within double quotes")
+print('You can also print an apostrophe like \' this inside single quotes')
 ```
 ```python
 cake = input('Enter your favourite cake:')
 print('My favourite cake is', cake)
 ```
-# Variables
+## Variables
 
 ```python
 name = 'shani'
@@ -31,7 +31,7 @@ age = age +20
 print('Simon is', age, 'years old') # more like it
 ```
 
-# Decisions/Conditionals
+## Decisions/Conditionals
 
 ```python
 if number < 1: 
@@ -46,12 +46,12 @@ With an IF statement, you test the statements in order.  IF the first condition 
 
 
 ![pfnp-if_then](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/cd31a90f-3d46-4a59-8508-928ae963a5af)
-# Loops
+## Loops
 Test the condition in the WHILE condition.  If it is not met then do the loop code and repeat.  Keep repeating the code until the WHILE condition is met.  Or you run out of power...
 
 ![pfnp-loop](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/a531895e-fe32-49e5-8265-6475c91b93f5)
 
-# Lists
+## Lists
 ```python
 vehicles = ["car", "bus", "train"]
 vehicles.append("bike")
