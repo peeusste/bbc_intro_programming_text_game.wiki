@@ -16,11 +16,22 @@ print('You can also print an apostrophe like \' this')
 # Variables
 # Decisions/Conditionals
 
+```python
+if number < 1: 
+   print('a negative number')
+elif number > 1:
+   print('a positive number')
+else:
+   print('zero')
+```
+
+With an IF statement, you test the statements in order.  IF the first condition is met then do the code below it.  If not then try the next ELIF and repeat for any more ELIF statements.  If neither the IF condition or any ELIF condtions are met then do the ELSE code. 
+
+
 ![pfnp-if_then](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/cd31a90f-3d46-4a59-8508-928ae963a5af)
-
 # Loops
+Test the condition in the WHILE condition.  If it is not met then do the loop code and repeat.  Keep repeating the code until the WHILE condition is met.  Or you run out of power...
 
-![pfnp-loop](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/5f3ebe34-4459-41ee-b873-2b2e4548ebc2)
-
+![pfnp-loop](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/a531895e-fe32-49e5-8265-6475c91b93f5)
 # Lists
 
