@@ -22,7 +22,10 @@ name = 'fred'
 print(x)
 ```
 ```python
-
+age = 34
+print('Simon is', age, 'years old') #really?
+age = age +20
+print('Simon is', age, 'years old') # more like it
 ```
 
 # Decisions/Conditionals
