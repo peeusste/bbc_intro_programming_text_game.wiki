@@ -43,13 +43,13 @@ else:
    print('Zero')
 ```
 
-With an `if` statement, you test the statements in order.  IF the first condition is met then do the code below it.  If not then try the next `elif` and repeat for any more `elif` statements.  If neither the `if` condition or any `elif`condtions are met then do the `else` code. Here's a little diagram to make that clearer:
+In a series of `if` statements, the conditions are tested in order. If the first condition is met then the code below it is executed. If not then the next `elif` is tested and then this is repeated for any more `elif` statements. If neither the `if` condition nor any `elif` conditions are met then the `else` code is executed. Here's a little diagram to make that clearer:
 
 
 ![pfnp-if_then](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/cd31a90f-3d46-4a59-8508-928ae963a5af)
 
 ## Loops
-Test the condition in the `while` condition.  If it is not met then do the loop code and repeat.  Keep repeating the code until the `while` condition is met. This diagram might explain it better:
+The condition in the `while` condition is tested. If it is not met then the code within the loop is executed. The code will then continue to be executed until the `while` condition is met. This diagram might explain it better:
 
 ![pfnp-loop](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/a531895e-fe32-49e5-8265-6475c91b93f5)
 
