@@ -13,7 +13,7 @@ print("You can print an apostrophe like ' this within double quotes")
 print('You can also print an apostrophe like \' this inside single quotes')
 ```
 ```python
-cake = input('Enter your favourite cake:')
+cake = input('Enter your favourite cake:') # get a string input from the keyboard
 print('My favourite cake is', cake)
 ```
 ## Variables
@@ -34,7 +34,7 @@ print('Simon is', simons_age, 'years old') # more like it
 ## Decisions/Conditionals
 
 ```python
-number = int(input('Enter a number:'))
+number = int(input('Enter a number:')) # get a string input from the keyboard and convert it to an integer
 if number < 1: 
    print('A negative number')
 elif number > 1:
