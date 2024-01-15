@@ -1,4 +1,12 @@
 # Printing & Keyboard input
+
+print('Hello, World!')
+
+print("You can use double or single quotes - be consistent")
+
+print("You can print an apostrophe like '")
+print('You can also print an apostrophe like \'')
+
 # Variables
 # Decisions/Conditionals
 
