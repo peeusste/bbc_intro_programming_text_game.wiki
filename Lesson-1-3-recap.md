@@ -61,12 +61,3 @@ while vehicle_count < len(vehicles):
    print('Ways to travel', vehicle [vehicle_count])
    vehicle_count= vehicle_count + 1
 ```
-```python
-We also saw how we can make multiple comparisons in one if statement
-
-user_input = input('What do you want to do >')
-
-if user_input == 'go' or user_input == 'move':
-    print('you move forwards')
-```
-
