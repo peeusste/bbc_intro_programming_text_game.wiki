@@ -20,9 +20,9 @@ print('My favourite cake is', cake)
 
 ```python
 name = 'shani'
-print(x)
+print(name)
 name = 'fred'
-print(x)
+print(name)
 ```
 ```python
 age = 34
