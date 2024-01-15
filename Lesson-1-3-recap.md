@@ -12,7 +12,10 @@ print("You can use double or single quotes - be consistent")
 print("You can print an apostrophe like ' this")
 print('You can also print an apostrophe like \' this')
 ```
-
+```python
+cake = input('Enter your favourite cake:')
+print('My favourite cake is', cake)
+```
 # Variables
 
 ```python
