@@ -49,7 +49,7 @@ With an `if` statement, you test the statements in order.  IF the first conditio
 ![pfnp-if_then](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/cd31a90f-3d46-4a59-8508-928ae963a5af)
 
 ## Loops
-Test the condition in the `while` condition.  If it is not met then do the loop code and repeat.  Keep repeating the code until the `while` condition is met.  Or you run out of power...
+Test the condition in the `while` condition.  If it is not met then do the loop code and repeat.  Keep repeating the code until the `while` condition is met. This diagram might explain it better:
 
 ![pfnp-loop](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/a531895e-fe32-49e5-8265-6475c91b93f5)
 
@@ -60,6 +60,6 @@ vehicles.append("bike")
 vehicle_count = 0
 
 while vehicle_count < len(vehicles):
-   print('Ways to travel', vehicle [vehicle_count])
+   print('You can travel by', vehicles [vehicle_count])
    vehicle_count= vehicle_count + 1
 ```
