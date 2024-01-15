@@ -60,7 +60,7 @@ You can use lists to store multiple items in a single variable. In the following
 ```python
 vehicles = ["car", "bus", "train"]
 vehicles.append("bike")
-vehicle_count = 0
+vehicle_count = 0   # Note that the first item always has an index of zero
 
 while vehicle_count < len(vehicles):
    print('You can travel by', vehicles [vehicle_count])
