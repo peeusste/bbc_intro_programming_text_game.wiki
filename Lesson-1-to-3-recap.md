@@ -43,7 +43,7 @@ else:
    print('Zero')
 ```
 
-In a series of `if` statements, the conditions are tested in order. If the first condition is met then the code below it is executed. If not then the next `elif` is tested and then this is repeated for any more `elif` statements. If neither the `if` condition nor any `elif` conditions are met then the `else` code is executed. Here's a little diagram to make that clearer:
+In an `if` statement, the conditions are tested in order. If the first condition is met then the code below it is executed. If the condition is not met then the next `elif` is tested and then this is repeated for any more `elif` statements. If neither the `if` condition nor any `elif` conditions are met then the `else` code is executed. Here's a little diagram to make that clearer:
 
 
 ![pfnp-if_then](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/cd31a90f-3d46-4a59-8508-928ae963a5af)
