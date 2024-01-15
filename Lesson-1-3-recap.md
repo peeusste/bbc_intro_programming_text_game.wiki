@@ -14,6 +14,17 @@ print('You can also print an apostrophe like \' this')
 ```
 
 # Variables
+
+```python
+name = 'shani'
+print(x)
+name = 'fred'
+print(x)
+```
+```python
+
+```
+
 # Decisions/Conditionals
 
 ```python
