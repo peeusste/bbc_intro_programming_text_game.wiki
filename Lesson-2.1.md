@@ -73,7 +73,7 @@ Here is a list of common conditional operators which can be combined with the `i
 * Greater than or equal to: `a >= b`
 
 # Challenge
-* Set a predefined password
+* Set a predefined password (as a string)
 * Prompt the user to enter a password 
 * If they enter the wrong password display an error message. If it's correct then display a success message
 ## Solution
