@@ -13,6 +13,11 @@ Tip: When testing, start off with a small number of fruits to begin with
 
 **Note**: You can solve this challenge by using `input`, variables for counters, a `while `loop and `if`/`elif` statements
 
+## Extra crazy challenge
+Oh oh, your friend has just said to you that she now wants to know how many other items were in the bag! 
+
+Add a catch-all for other items and print out the number of other items.
+
 ## Solution
 <details closed>
 <summary>Reveal link to the solution</summary>
