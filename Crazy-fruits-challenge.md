@@ -11,7 +11,7 @@ Finally, print out the total number of bananas and apples
 
 Tip: When testing, start off with a small number of fruits to begin with
 
-**Note**: You can solve this challenge by using `input`s, variables for counters, a `while `loop and `if`/`elif` statements
+**Note**: You can solve this challenge by using `input`, variables for counters, a `while `loop and `if`/`elif` statements
 
 ## Solution
 <details closed>
