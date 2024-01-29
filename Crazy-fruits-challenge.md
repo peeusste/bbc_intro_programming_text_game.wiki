@@ -1,7 +1,7 @@
 ## Crazy fruits coding challenge
 Your friend has a number of fruits in a bag and asks you to count the number of bananas and apples
 
-First, ask her how many she has
+First, ask how many items she has
 
 Then as she takes each one out of the bag, ask her to enter the type of fruit (banana, apple etc)
 
@@ -16,7 +16,7 @@ Tip: When testing, start off with a small number of fruits to begin with
 ## Extra crazy challenge
 Oh oh! Your friend has just said to you that she now also wants to know how many other items were in the bag! 
 
-Add a catch-all for other items and print out the number of other items as well as the apples and bananas.
+Add a catch-all for other items and print out the number of other items as well as the number of apples and bananas.
 
 ## Solution
 <details closed>
