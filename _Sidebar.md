@@ -28,6 +28,7 @@
 
 </details>
 
+[Crazy fruits challenge](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/CrazyFruitsChallenge.py)
 
 <details open>
 <summary>Lesson 3</summary>
