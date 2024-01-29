@@ -1,4 +1,4 @@
-## Crazy Fruits Coding Challenge
+## Crazy fruits coding challenge
 Your friend has a number of fruits in a bag and asks you to count the number of bananas and apples
 
 First, ask her how many she has
