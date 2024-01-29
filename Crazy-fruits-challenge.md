@@ -21,7 +21,7 @@ Tip: When testing, start off with a small number of fruits to begin with
 Remember to use the back button to return here!
 <br>
 
-[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/Crazy‐fruits‐challenge.py)
+[Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/CrazyFruitsChallenge.py)
 
 
 </details>
