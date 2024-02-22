@@ -59,15 +59,15 @@ print('My new place of birth is', person['place_of_birth'])
 And using the same idea, you can add new value-key pairs
 
 ```python
-person['workPlace'] = 'Wood Norton'
-print('I work in', person['workPlace'])
+person['work_place'] = 'Wood Norton'
+print('I work in', person['work_place'])
 ```
 
 Likewise, you can remove items using `pop`
 ```python
-person.pop('workPlace')
+person.pop('work_place')
 print(person)
-print('I work in', person['workPlace']) # This will now give an error
+print('I work in', person['work_place']) # This will now give an error
 ```
 
 ## Challenge
