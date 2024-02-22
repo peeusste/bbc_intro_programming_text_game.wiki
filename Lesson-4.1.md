@@ -40,8 +40,8 @@ person = {
     'age': 54
 }
 
-print( person[ 'name'] )
-print( person[ 'age'] )
+print( person['name'] )
+print( person['age'] )
 
 my_name = person['name']
 my_pob = person['place_of_birth']
