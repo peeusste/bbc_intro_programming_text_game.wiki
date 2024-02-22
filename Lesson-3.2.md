@@ -23,7 +23,7 @@ if user_input == 'go' or user_input == 'move':
 else:
     print('I don\'t know what to do')
 ```
-## Practical exercise
+## Challenge
 * Ask the user about the weather and their preference for indoor activities
 * Based on those two suggest an activity
 * You can make this as simple or a complicated as you like but be sure to include multiple comparisons
