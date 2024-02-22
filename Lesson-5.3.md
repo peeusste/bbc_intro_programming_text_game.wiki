@@ -24,7 +24,7 @@ It is important to note that you cannot change the contents of the original stri
 
 Python has a whole load of built-in methods that you can use on strings such as converting to upper/lower case or replacing a character with another. More of which later!
 
-## Practical exercise
+## Challenge
 * Take the famous quote: "The course of true love never did run smooth" (or use your own quote)
 * Split the quote at every space to get individual words
 * Print out the list of words
