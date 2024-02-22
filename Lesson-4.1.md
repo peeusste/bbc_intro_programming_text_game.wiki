@@ -3,7 +3,7 @@
 We've already seen how we can store a group of variables in a list...
 
 ```python
-myList = ['car', 'boat', 'glider']
+my_list = ['car', 'boat', 'glider']
 ```
 
 Now we are going to introduce another data structure to give us even more flexibility in the way we manage our data.  It's called a dictionary.
