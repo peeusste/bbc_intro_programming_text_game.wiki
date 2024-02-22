@@ -13,7 +13,7 @@ Now we are going to introduce another data structure to give us even more flexib
 The simplest way to think of a dictionary is as a set of key-value pairs...
 
 ```python
-myDict = {
+person = {
     'name': 'Simon',
     'placeOfBirth': 'London',
     'age': 54
