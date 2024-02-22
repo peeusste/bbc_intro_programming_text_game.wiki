@@ -34,18 +34,18 @@ Some things to note about the example above.
 In the same way we can access individual items in a list by specifying an index we can get a specific value from our dictionary by referencing its key
 
 ```python
-myDict = {
+person = {
     'name': 'Simon',
     'placeOfBirth': 'London',
     'age': 54
 }
 
-print( myDict[ 'name'] )
-print( myDict[ 'age'] )
+print( person[ 'name'] )
+print( person[ 'age'] )
 
-my_name = myDict['name']
-my_pob = myDict['placeOfBirth']
-my_age = myDict['age']
+my_name = person['name']
+my_pob = person['placeOfBirth']
+my_age = person['age']
 
 print('My name is', my_name, 'and I was born in', my_pob, 'and I am', my_age, 'years old')
 ```
@@ -53,21 +53,21 @@ print('My name is', my_name, 'and I was born in', my_pob, 'and I am', my_age, 'y
 
 It is easy enough to change values
 ```python
-myDict['placeOfBirth'] = 'Lisbon'
-print('My new place of birth is', myDict['placeOfBirth'])
+person['placeOfBirth'] = 'Lisbon'
+print('My new place of birth is', person['placeOfBirth'])
 ```
 And using the same idea, you can add new value-key pairs
 
 ```python
-myDict['workPlace'] = 'Wood Norton'
-print('I work in', myDict['workPlace'])
+person['workPlace'] = 'Wood Norton'
+print('I work in', person['workPlace'])
 ```
 
 Likewise, you can remove items using `pop`
 ```python
-myDict.pop('workPlace')
-print(myDict)
-print('I work in', myDict['workPlace']) # This will now give an error
+person.pop('workPlace')
+print(person)
+print('I work in', person['workPlace']) # This will now give an error
 ```
 
 ## Challenge
