@@ -37,7 +37,7 @@ print('Simon is', simons_age, 'years old') # more like it
 number = int(input('Enter a number:')) # get a string input from the keyboard and convert it to an integer
 if number < 0: 
    print('A negative number')
-elif number > 1:
+elif number > 0:
    print('A positive number')
 else:
    print('Zero')
