@@ -40,7 +40,8 @@
 3.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-3.3)
 </details>
 
-[The Real World] (https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Untangling-Python-programming,-software-and-web-development)
+[The Real World](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Untangling-Python-programming,-software-and-web-development)
+
 [Lesson 1 to 3 Recap](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-1-to-3-recap)
 
 <details open>
