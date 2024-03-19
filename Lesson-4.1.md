@@ -72,7 +72,8 @@ print('I work in', person['work_place']) # This will now give an error
 
 ## Challenge
 * Create a dictionary for a book that contains key-value pairs for title, author, published_year and genre
-* Create variables for each that stores each value and print out a meaningful phrase using the variables 
+* If you want, you can create variables that stores each value 
+* Print out a meaningful phrase (using the variables if used)
 * Change one or more of the values and print out the new phrase
 
 ## Solution
