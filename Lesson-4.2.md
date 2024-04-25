@@ -33,6 +33,7 @@ random.randint(start, stop)
 * The user has a pre-defined number of tries to guess a number between 1 and 10
 * Give the user relevant messaging whilst attempting to guess the number
 * HINT: You may need to use the `break` command to exit the loop
+* HINT: Break the problem down into parts and test each part eg get the random part working first, then the guess, then the looping
 
 ## Solution
 <details closed>
