@@ -10,13 +10,13 @@ print(my_list[2])
 and if we know the key, we can display the associated value in a dictionary...
 
 ```python
-my_dict = {
+fruit_dict = {
    'apple': 'green',
    'banana': 'yellow',
    'strawberry': 'red'
 }
 
-print( my_dict['banana'] )
+print( fruit_dict['banana'] )
 ```
 
 But what if we want to check if item exists in a list?   We can use the ```in``` keyword, like this...
@@ -33,15 +33,15 @@ else:
 We can also use ```in``` to check if a key exists in a dictionary...
 
 ```python
-my_dict = {
+fruit_dict = {
    'apple': 'green',
    'banana': 'yellow',
    'strawberry': 'red'
 }
 fruit = 'banana'
 
-if fruit in my_dict:
-   print( 'Found', fruit, 'in the dictionary' )
+if fruit in fruit_dict:
+   print( 'Found', fruit, "in the dictionary. Its colour is", fruit_dict[fruit])
 else:
    print( 'Could not find', fruit, 'in the dictionary')
 ```
