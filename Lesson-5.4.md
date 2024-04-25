@@ -51,7 +51,7 @@ From a given dictionary containing a name and associated job role, write a Pytho
 
 * Prompt the user to enter a name. Check if this name exists in the dictionary. If the name exists, retrieve and display the person's role from the dictionary
 
-* If the name does not exist in the list, display a message indicating that the name was not found
+* If the name does not exist in the dictionary, display a message indicating that the name was not found
 
 You could use this data as a starting point but feel free to make up your own
 
