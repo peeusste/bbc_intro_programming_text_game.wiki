@@ -1,7 +1,5 @@
 ## Managing lists
 
-<<<JIM: not sure what to do with this>>>
-
 ### What is the length of my list and why does it matter?
 
 The Python list method `len()` returns the number of elements in a list
