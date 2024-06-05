@@ -15,3 +15,18 @@
           faucibus velit, sit amet hendrerit lacus.
         </p>
       </section>
+```
+```css
+body {
+  font-family: Arial, sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+header {
+  background: #333;
+  color: #fff;
+  padding: 10px 20px;
+  text-align: center;
+}
+```
