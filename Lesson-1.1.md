@@ -8,6 +8,26 @@ Let's start by printing a simple message to the screen, type in the following:
 print('Hello, World!')
 ```   
 
+```HTML
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>This is the title of the page</title>
+  </head>
+  <body>
+    <h1>My summer holiday</h1>
+    <p>Some more text</p>
+    <p>Even more text</p>
+    <p>Even more text but! <br />...this time in <strong>bold</strong>...</p>
+
+    <h2>Photos</h2>
+    <img
+      src="https://picsum.photos/id/124/400/300"
+      alt="A boat on a calm sea"
+    />
+  </body>
+</html>
+```  
 Then click on Run
 
 If you need to print an apostrophe `'`
