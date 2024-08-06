@@ -22,4 +22,4 @@ We are going to use the following online editor for the start of this course: [o
 Please spend five minutes setting up your screens. Our suggestion is to arrange a browser on one screen with two tabs and have the MS Teams call on the other screen. On the browser you'll want this wiki open on one tab and your [online editor](https://www.online-python.com/) on the other.
 
 ### A short note about version numbers
-In this course, we'll be using Python 3, as it is the current and future implementation of Python.
+In this course, we'll be using Python 3, as it is the current and most widely used implementation of Python.
