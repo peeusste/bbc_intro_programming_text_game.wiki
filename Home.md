@@ -23,9 +23,3 @@ Please spend five minutes setting up your screens. Our suggestion is to arrange 
 
 ### A short note about version numbers
 In this course, we'll be using Python 3, as it is the current and future implementation of Python.
-
-You can check the version of Python you are using by opening a text window (Windows) or a console (Mac) and typing...
-
-```python
-python3 -V
-```
