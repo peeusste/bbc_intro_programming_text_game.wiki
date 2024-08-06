@@ -35,7 +35,7 @@ while True:
         print('Let me try to help you')
     elif user_response == 'sing':
         print('La la de da')
-    elif myFirstVariable == 'order pizza':
+    elif user_response == 'order pizza':
         print("Spicy American is on its way")
     else:
         print("You typed - ", user_response, " - I don't know what to do about that")
