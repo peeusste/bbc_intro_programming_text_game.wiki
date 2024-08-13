@@ -4,7 +4,7 @@
 
 This lesson starts with the great news that YOU don't have to write all the code!
 
-In fact code to do common tasks in programming have probably already been written for you. This prewritten code is available to us in the form of *modules*
+In fact, code to do common tasks in programming has probably already been written for you. This prewritten code is available to us in the form of *modules*
 
 An example of a module is `datetime` which has lots of code to help us deal with, well er, time and dates
 
