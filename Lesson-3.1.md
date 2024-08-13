@@ -42,6 +42,9 @@ You can add an item to the end of a list using the `append` method
 my_fruits = ["apple", "banana", "cherry"]
 my_fruits.append("strawberry")
 print (my_fruits)
+# You can also remove items
+my_fruits.remove("apple")
+print (my_fruits)
 ```
 
 ## Challenge #1
