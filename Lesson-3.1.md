@@ -37,12 +37,13 @@ while x < len(my_fruits):
    x = x + 1
 ```
 
-You can add an item to the end of a list using the `append` method
+You can add an item to the end of a list using the `append` method, or remove using the `remove` method
 ```python
 my_fruits = ["apple", "banana", "cherry"]
 my_fruits.append("strawberry")
 print (my_fruits)
-# You can also remove items
+
+# You can easily remove items
 my_fruits.remove("apple")
 print (my_fruits)
 ```
