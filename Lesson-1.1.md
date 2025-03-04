@@ -31,8 +31,7 @@ print("this won't fail either")
 	<p>We provide top-notch web development services.</p> 
 </section>
 ```
-<pre>
-<code>
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -42,8 +41,7 @@ print("this won't fail either")
     <h1>Hello, World!</h1>
 </body>
 </html>
-</code>
-</pre>
+
 
 You will soon learn that there are many different ways to do things in Python (and other programming languages).  There is not always a single right way. The most important thing is to be consistent once you make a choice.
 
