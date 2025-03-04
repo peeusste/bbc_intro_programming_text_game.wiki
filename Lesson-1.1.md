@@ -25,24 +25,6 @@ To get round having to escape apostrophes we can just use double quotes
 print("this won't fail either")
 ```
 
-```html
-<section id="about"> 
-	<h2>About Us</h2> 
-	<p>We provide top-notch web development services.</p> 
-</section>
-```
-```markdown
-    <!DOCTYPE html>
-    <html>
-    <head>
-        <title>My Page</title>
-    </head>
-    <body>
-        <h1>Hello, World!</h1>
-    </body>
-    </html>
-```
-
 You will soon learn that there are many different ways to do things in Python (and other programming languages).  There is not always a single right way. The most important thing is to be consistent once you make a choice.
 
 ## Challenge 
