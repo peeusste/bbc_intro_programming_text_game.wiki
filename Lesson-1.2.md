@@ -16,7 +16,7 @@ Variables can be of different **types** e.g. x = 5 is an integer and y = 'fred' 
 
 Integers are just whole numbers that can be negative, zero or positive eg -6, 0 or 153
 
-You can use 'single quotes' or "double quotes" to denote string, for example ```y = "fred"```
+You can use 'single quotes' or "double quotes" to denote strings, for example ```y = "fred"```
 
 You can change the value of variables (and the type)
 
