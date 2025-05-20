@@ -8,7 +8,7 @@ Let's start by printing a simple message to the screen, type in the following:
 print('Hello, World!')
 ```   
 
-Then click on Run
+Then click on **Run**, you can also use the shortcuts F8 or Ctrl+Enter
 
 If you need to print an apostrophe `'`
 
