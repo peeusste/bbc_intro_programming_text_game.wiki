@@ -18,7 +18,7 @@ x = 4
 
 ### Making a start on our game
 
-Can you write some code to show the use of both input and output?
+Can you write some code to show the use of both input and output?  For exampe, ask the user a question and then print a response.
 
 <details closed>
 <summary>Reveal code</summary>
