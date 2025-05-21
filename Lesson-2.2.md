@@ -42,7 +42,7 @@ while True:
 
 ## Challenge
 * Create a countdown timer that counts down from a specified number entered by the user until it reaches zero
-* Use appropriate messaging, like at a rocket launching!
+* Use appropriate messaging, like at a rocket launch!
 
 ## Solution
 <details closed>
