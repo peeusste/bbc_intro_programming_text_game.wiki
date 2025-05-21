@@ -40,7 +40,7 @@ Variable names are case sensitive
 
 ```python
 a = 4
-A = "lilly"
+A = 'Mira'
 print(a)
 print(A)
 ```
