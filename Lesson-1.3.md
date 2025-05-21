@@ -1,6 +1,6 @@
 ## Getting input from the keyboard
 
-In this example, name is assigned whatever text the user inputs. This will always be a string
+In this example, the variable `name` is assigned whatever text the user inputs. This will always be a string
 ```python
 print('Enter your name:')
 name = input()
