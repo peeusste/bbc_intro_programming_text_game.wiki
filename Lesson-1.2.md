@@ -57,15 +57,15 @@ print(x)
 You can print text and variables together
 
 ```python
-x = 54
-print('Simon is', x, 'years old')
+x = 64
+print('Mira is', x, 'years old')
 ```
 
 It's normally good practice to use descriptive variable names to aid readability of your code. Python favours snake_case (words separated with underscores) over camelCase (words joined together, and the first letter of each subsequent word is capitalized)
 
 ```python
 age = 64
-persons_name = 'Fred'
+persons_name = 'Mira'
 print(persons_name, 'is', age, 'years old')
 ```
 ## Challenge
