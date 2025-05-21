@@ -12,6 +12,7 @@ Finally, print out the total number of bananas and apples
 Tip: When testing, start off with a small number of fruits to begin with
 
 **Note**: You can solve this challenge by using `input`, variables for counters, a `while `loop and `if`/`elif` statements
+Again, it might be helpful to copy the text over and turn it into comments
 
 ## Extra crazy challenge
 Oh oh! Your friend has just said to you that she now also wants to know how many other items were in the bag! 
