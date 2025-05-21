@@ -17,9 +17,9 @@ if car_is_broken == True:
 
 The use of whitespace here is very Python specific. Other languages have different conventions and rules. 
 
-You can use spaces or tabs but spaces are preferred after the initial ```if``` statement (just be consistent). You'll get an error if you miss spaces/tabs out (try this and see the error).
+You can use spaces or tabs but spaces are preferred after the initial ```if``` statement (just be consistent). You may get an error if you miss spaces/tabs out (depending on the editor you are using).
 
-Also, note that case is important. Keywords like ```if``` have to be lowercase. ```True``` and ```False``` are *values* (built-in constants, in fact).  These have to have an initial capital. Again, see what errors you get if you break these rules.
+Also, note that case is important. Keywords like ```if``` have to be lowercase. ```True``` and ```False``` are *values* (built-in constants, in fact).  These have to have an initial capital. See what errors you get if you break these rules.
 
 ***
 
