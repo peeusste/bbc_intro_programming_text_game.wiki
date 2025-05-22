@@ -15,7 +15,7 @@ Then there will be some examples and challenges for you to try on your own.
 Have a go at every challenge and afterwards compare your answer with the code in the corresponding [Lesson](https://github.com/peeusste/bbc_intro_programming_text_game/tree/main/Lessons) folder in GitHub.
 
 ### About Python
-Python is a simple, readable, and versatile programming language that's widely used in areas like web development, AI, and much more—which we’ll look at later on. It has a huge community and a rich collection of libraries to help you do just about anything. 
+Python is a simple, readable, and versatile programming language that's widely used in areas like web development, AI, and much more (which we’ll look at later on). It has a huge community and a rich collection of libraries to help you do just about anything. 
 
 While we’re using Python here, the main goal is to introduce you to general programming concepts that apply across many languages.
 
