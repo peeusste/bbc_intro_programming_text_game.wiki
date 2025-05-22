@@ -25,8 +25,9 @@ While we’re using Python here, the main goal is to introduce you to general pr
 
 We are going to use the following online editor for the start of this course: [online-python.com](https://www.online-python.com/)
 
+### A short note about version numbers
+In this course, we'll be using Python 3, as it is the current and most widely used implementation of Python.
+
 ### Setting up your screens
 Please spend five minutes setting up your screens. Our suggestion is to arrange a browser on one screen with two tabs and have the MS Teams call on the other screen. On the browser you'll want this wiki open on one tab and your [online editor](https://www.online-python.com/) on the other.
 
-### A short note about version numbers
-In this course, we'll be using Python 3, as it is the current and most widely used implementation of Python.
