@@ -1,6 +1,6 @@
 # Programming for non-programmers wiki lessons
 
-This wiki contains the lessons where we will learn basic programming skills using Python.
+This wiki-based website contains the lessons where we will learn basic programming skills using Python.
 
 Our course is about giving you a general introduction to programming rather than a specific introduction to Python so we will try to avoid any concepts that are specific or unique to Python.
 
