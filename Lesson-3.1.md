@@ -26,7 +26,7 @@ Python has several built-in helper methods that you can use on lists. For exampl
 my_fruits = ["apple", "banana", "cherry"]
 print("Number of items in list:", len(my_fruits))
 ```
-We can use a variable and ```while``` loop to step through (or iterate) through a list.
+We can use a variable and ```while``` loop to step through (or iterate) through a list:
 
 ```python
 my_fruits = ["apple", "banana", "cherry"]
@@ -37,7 +37,7 @@ while x < len(my_fruits):
    x = x + 1
 ```
 
-You can add an item to the end of a list using the `append` method, or remove using the `remove` method
+You can add an item to the end of a list using the `append` method, or remove using the `remove` method:
 ```python
 my_fruits = ["apple", "banana", "cherry"]
 my_fruits.append("strawberry")
