@@ -6,7 +6,7 @@ This lesson starts with the great news that YOU don't have to write all the code
 
 In fact, code to do common tasks in programming has probably already been written for you. This prewritten code is available to us in the form of *modules*
 
-An example of a module is `datetime` which has lots of code to help us deal with, well er, time and dates
+An example of a module is `datetime` which has lots of code to help us deal with, well er, dates and times
 
 We just need to know how to import the module and then access the functions inside it
 
