@@ -25,10 +25,10 @@ name = 'Fred'
 print(name)
 ```
 ```python
-simons_age = 34
-print('Simon is', simons_age, 'years old') # really?
-simons_age = simons_age + 20
-print('Simon is', simons_age, 'years old') # more like it
+shanis_age = 12
+print('Shani is', shanis_age, 'years old') # really?
+shanis_age = shanis_age + 20
+print('Shani is', shanis_age, 'years old') # more like it
 ```
 
 ## Decisions/Conditionals
