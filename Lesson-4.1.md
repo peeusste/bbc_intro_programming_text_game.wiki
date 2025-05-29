@@ -1,16 +1,16 @@
 ## Dictionaries
 
-We've already seen how we can store a group of variables in a list...
+We've already seen how we can store a group of variables in a list:
 
 ```python
 my_list = ['car', 'boat', 'glider']
 ```
 
-Now we are going to introduce another data structure to give us even more flexibility in the way we manage our data.  It's called a dictionary.
+Now we are going to introduce another data structure to give us even more flexibility in the way we manage our data.  It's called a dictionary
 
 ### Defining or creating a dictionary
 
-The simplest way to think of a dictionary is as a set of key-value pairs...
+The simplest way to think of a dictionary is as a set of key-value pairs:
 
 ```python
 person = {
@@ -35,9 +35,9 @@ In the same way we can access individual items in a list by specifying an index 
 
 ```python
 person = {
-    'name': 'Simon',
+    'name': 'Paul',
     'place_of_birth': 'London',
-    'age': 54
+    'age': 33
 }
 
 print( person['name'] )
@@ -59,7 +59,7 @@ print('My new place of birth is', person['place_of_birth'])
 And using the same idea, you can add new value-key pairs
 
 ```python
-person['work_place'] = 'Wood Norton'
+person['work_place'] = 'Glasgow'
 print('I work in', person['work_place'])
 ```
 
