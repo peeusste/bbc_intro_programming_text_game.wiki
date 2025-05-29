@@ -53,6 +53,7 @@ print (my_fruits)
 * Create a list of your favourite films 
 * Print out the name of each film with an appropriate message
 * The films could be  "Citizen Kane", "The Matrix", "The Godfather" and "The Shawshank Redemption"
+* Try adding a new film and removing an existing film using the append and remove methods
 
 ## Challenge #2
 * Using the same list of films, prompt the user with the name of the film and ask for a rating for that film
