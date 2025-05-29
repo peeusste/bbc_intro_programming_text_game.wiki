@@ -1,6 +1,6 @@
 ## More decisions, compound conditionals
 
-We already know how to make decisions in our code using a conditional statement.
+We already know how to make decisions in our code using a conditional statement:
 
 ```python
 x = 15
