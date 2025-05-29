@@ -55,7 +55,9 @@ The condition in the `while` condition is tested. If it is not met then the code
 
 ## Lists
 
-You can use lists to store multiple items in a single variable. In the following example, we declare a list of vehicles and then use `append` to add another one. We then loop through the list printing out the ways to travel.
+You can use lists to store multiple items in a single variable
+
+In the following example, we declare a list of vehicles and then use `append` to add another one. We then loop through the list printing out the ways to travel
 
 ```python
 vehicles = ["car", "bus", "train"]
