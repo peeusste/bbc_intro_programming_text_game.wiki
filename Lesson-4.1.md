@@ -14,9 +14,9 @@ The simplest way to think of a dictionary is as a set of key-value pairs:
 
 ```python
 person = {
-    'name': 'Simon',
-    'place_of_birth': 'London',
-    'age': 54
+    'name': 'Paul',
+    'place_of_birth': 'Paisley',
+    'age': 33
 }
 ```
 
@@ -36,7 +36,7 @@ In the same way we can access individual items in a list by specifying an index 
 ```python
 person = {
     'name': 'Paul',
-    'place_of_birth': 'London',
+    'place_of_birth': 'Paisley',
     'age': 33
 }
 
