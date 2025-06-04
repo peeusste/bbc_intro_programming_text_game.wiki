@@ -38,10 +38,11 @@ random.randint(start, stop)
 ## Solution
 <details closed>
 <summary>Reveal link to the solution</summary>
-<br>
 
+<br>
 Remember to use the back button to return here!
 <br>
+
 [Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/4.2Lesson.py)
 </details>
 
