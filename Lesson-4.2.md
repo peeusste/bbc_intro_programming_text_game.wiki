@@ -47,7 +47,7 @@ Remember to use the back button to return here!
 </details>
 
 ## Challenge #2 (no solution given)
-* Make the guessing game more difficult by say having the range between 1 and 50
+* Make the guessing game more difficult by having the range between 1 and 50
 * Give the user clues as to whether they are "cold, warm or hot"
-
+* You will have to define what "cold, warm or hot" means yourself 
 
