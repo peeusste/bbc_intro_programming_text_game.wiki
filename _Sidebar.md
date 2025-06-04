@@ -80,11 +80,3 @@
 6.3 [Bringing it all together](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-6.3)
 
 </details>
-
-<details open>
-<summary>Lesson 7</summary>
-</details>
-
-<details open>
-<summary>Lesson 8</summary>
-</details>
