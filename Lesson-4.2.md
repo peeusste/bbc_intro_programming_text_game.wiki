@@ -28,7 +28,7 @@ random.randint(start, stop)
 
 *A method is a type of function. We don't need to worry about the difference here, suffice to say a method is like a function that is tied to a specific piece of code (in this case the `random` module)
 
-## Challenge
+## Challenge #1
 * Create a number guessing game! 
 * The user has a pre-defined number of tries to guess a number between 1 and 10
 * Give the user relevant messaging whilst attempting to guess the number
@@ -42,8 +42,11 @@ random.randint(start, stop)
 
 Remember to use the back button to return here!
 <br>
-
 [Suggested solution here](https://github.com/peeusste/bbc_intro_programming_text_game/blob/main/Lessons/4.2Lesson.py)
-
-
 </details>
+
+## Challenge #2 (no solution given)
+* Make the guessing game more difficult by say having the range between 1 and 50
+* Give the user clues as to whether they are "cold, warm or hot"
+
+
