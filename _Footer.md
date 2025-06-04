@@ -1,1 +1,1 @@
-[Try the code in this online python editor](https://www.online-python.com/)
+[Online python code editor](https://www.online-python.com/)
