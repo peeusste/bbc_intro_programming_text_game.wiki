@@ -19,12 +19,12 @@ If we wanted to create a data structure to capture the details of several people
 ```python
 people = {
     'simon': {
-        'name': 'Simon',
+        'name': 'Simon Smith',
         'placeOfBirth': 'London',
         'age': 54
     },
     'rani': {
-        'name': 'Rani',
+        'name': 'Rani Yadav',
         'placeOfBirth': 'Newcastle',
         'age': 32
     }
