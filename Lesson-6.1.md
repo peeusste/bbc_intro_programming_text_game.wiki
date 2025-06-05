@@ -40,7 +40,9 @@ Here we are chaining three methods. Each method in the chain operates on the res
 Method chaining can make the code more readable by reducing the need for temporary variables and by breaking down complex operations into a series of simpler steps
 
 ## Challenges
-1. Rewrite the going home example above using method chaining so we don't need the `user_input` variable. Use `.upper()` instead of `.lower()`
+1. Let's rewrite the going home example above using method chaining so we don't need the `user_input` variable. Use `.upper()` instead of `.lower()`
+
+
 2. Code breaker!
 * You've intercepted a secret message that's been passed from one of the delegates on the course to another
 * It is gobbledegook but you've also discovered the cypher!
