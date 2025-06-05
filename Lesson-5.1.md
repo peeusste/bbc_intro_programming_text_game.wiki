@@ -33,7 +33,7 @@ people = {
 print( people['simon'] ) # print out the whole of the sub-dictionary 'simon'
 print( people['simon'] ['age'] ) # print out just one value of the sub-dictionary 'simon'
 ```
-* 'simon' and 'rani' are names of the nested dictionaries but are also keys in the outer-dictionaries
+* 'Simon' and 'Rani' are names in the nested dictionaries but are also keys in the outer dictionaries
 * You need a comma after each of the nested dictionaries
 * Nested dictionaries use a colon instead of an equal sign
 * Whitespace really helps here to help you understand your data
