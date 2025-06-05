@@ -1,4 +1,4 @@
-## Managing lists
+## Managing lists (again!)
 
 ### What is the length of my list and why does it matter?
 
