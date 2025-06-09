@@ -20,12 +20,11 @@ import random # bring the prewritten random code into our code
 print(random.randint(1, 10))
 ```
 
-The `random` module has a method* in it called `randint` that produces a random whole number between two values you specify
+The `random` module has a method* in it called `randint` that produces a random whole number between two values you specify: `random.randint(lower_limit, upper_limit)`
 
 ```python
-random.randint(lower_limit, upper_limit)
 
-# Some examples
+# Some more examples
 print(random.randint(1, 3))  # Possible outputs: 1, 2, or 3
 print(random.randint(5, 5))  # Always returns 5
 print(random.randint(-2, 2)) # Possible outputs: -2, -1, 0, 1, 2
