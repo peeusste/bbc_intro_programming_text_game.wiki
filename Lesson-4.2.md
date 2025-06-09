@@ -23,7 +23,12 @@ print(random.randint(1, 10))
 The `random` module has a method* in it called `randint` that produces a random whole number between two values you specify
 
 ```python
-random.randint(start, stop)
+random.randint(lower_limit, upper_limit)
+
+# Some examples
+print(random.randint(1, 3))  # Possible outputs: 1, 2, or 3
+print(random.randint(5, 5))  # Always returns 5
+print(random.randint(-2, 2)) # Possible outputs: -2, -1, 0, 1, 2
 ``` 
 
 *A method is a type of function. We don't need to worry about the difference here, suffice to say a method is like a function that is tied to a specific piece of code (in this case the `random` module)
