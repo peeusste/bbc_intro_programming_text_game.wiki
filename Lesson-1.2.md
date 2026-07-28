@@ -82,6 +82,8 @@ print('The pizza costs £', pizza_price)
 ```
 If the user enters 12.99, Python converts the text "12.99" into the number (a float) 12.99, which can then be used in calculations.
 
+Floats also support arithmetic operations such as addition (+), subtraction (-), multiplication (*) and division (/).
+
 ***
 ## Challenge
 * Create two variables for two people's names and two for their ages. Assign them some values
