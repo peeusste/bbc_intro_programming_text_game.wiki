@@ -68,11 +68,11 @@ age = 64
 persons_name = 'Mira'
 print(persons_name, 'is', age, 'years old')
 ```
-
+***
 **Nerdy sidenote**
 Python also has floats, which are numbers with decimal places, such as 9.99 or 3.5.
 
-One thing to remember is that input() always returns a string. If you want to use a number with decimals in a calculation, you need to convert it using float().
+One thing to remember is that input() always returns a string. If you want to use a number with decimals in a calculation, you need to convert it using `float()`.
 
 For example, if we ask the user for the price of a pizza:
 ```python
