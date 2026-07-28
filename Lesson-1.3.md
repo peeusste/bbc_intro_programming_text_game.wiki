@@ -29,18 +29,18 @@ print('In a year\'s time, you will be', age + 1 , 'years old!')
 ***
 **Nerdy sidenote**
 
-Python also has floats, which are numbers with decimal places, such as 9.99 or 3.5.
+Python also has floats, which are numbers with decimal places, such as 9.99 or 3.5
 
-One thing to remember is that `input()` always returns a string. If you want to use a number with decimals in a calculation, you need to convert it using `float()`.
+One thing to remember is that `input()` always returns a string. If you want to use a number with decimals in a calculation, you need to convert it using `float()`
 
 For example, if we ask the user for the price of a pizza:
 ```python
 pizza_price = float(input('What is the price of the pizza? £'))
 print('The pizza costs £', pizza_price)
 ```
-If the user enters 12.99, Python converts the text "12.99" into the number (a float) 12.99, which can then be used in calculations.
+If the user enters 12.99, Python converts the text "12.99" into the number (a float) 12.99, which can then be used in calculations
 
-Floats also support arithmetic operations such as addition (+), subtraction (-), multiplication (*) and division (/).
+Floats also support arithmetic operations such as addition (+), subtraction (-), multiplication (*) and division (/)
 
 ***
 
@@ -49,7 +49,7 @@ Floats also support arithmetic operations such as addition (+), subtraction (-),
 * Print a message incorporating the pizza and topping. For example, saying it's a good choice and it's your favourite too (be creative!)
 
 ## Extra challenge
-A pizza restaurant lets you build your own pizza.
+A pizza restaurant lets you build your own pizza
 
 * Ask the user for the base price of a pizza
 * Ask how many extra toppings they want
