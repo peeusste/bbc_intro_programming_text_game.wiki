@@ -69,22 +69,6 @@ persons_name = 'Mira'
 print(persons_name, 'is', age, 'years old')
 ```
 ***
-**Nerdy sidenote**
-
-Python also has floats, which are numbers with decimal places, such as 9.99 or 3.5.
-
-One thing to remember is that `input()` always returns a string. If you want to use a number with decimals in a calculation, you need to convert it using `float()`.
-
-For example, if we ask the user for the price of a pizza:
-```python
-pizza_price = float(input('What is the price of the pizza? £'))
-print('The pizza costs £', pizza_price)
-```
-If the user enters 12.99, Python converts the text "12.99" into the number (a float) 12.99, which can then be used in calculations.
-
-Floats also support arithmetic operations such as addition (+), subtraction (-), multiplication (*) and division (/).
-
-***
 ## Challenge
 * Create two variables for two people's names and two for their ages. Assign them some values
 * Print out their names, ages and combined age
