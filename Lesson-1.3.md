@@ -48,7 +48,7 @@ Floats also support arithmetic operations such as addition (+), subtraction (-),
 * Prompt the user to enter their favourite pizza and favourite topping
 * Print a message incorporating the pizza and topping. For example, saying it's a good choice and it's your favourite too (be creative!)
 
-Extra challenge
+## Extra challenge
 A pizza restaurant lets you build your own pizza.
 
 * Ask the user for the base price of a pizza
