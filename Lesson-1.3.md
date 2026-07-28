@@ -49,7 +49,12 @@ Floats also support arithmetic operations such as addition (+), subtraction (-),
 * Print a message incorporating the pizza and topping. For example, saying it's a good choice and it's your favourite too (be creative!)
 
 Extra challenge
-* Prompt the user to enter three numbers. Then, output the sum of the three numbers
+A pizza restaurant lets you build your own pizza.
+
+* Ask the user for the base price of a pizza
+* Ask how many extra toppings they want
+* Each topping costs £1.50
+* Calculate and print the final price
 
 ## Solution
 <details closed>
