@@ -43,11 +43,9 @@ person = {
 print( person['name'] )
 print( person['age'] )
 
-my_name = person['name']
-my_pob = person['place_of_birth']
-my_age = person['age']
-
-print('My name is', my_name, 'and I was born in', my_pob, 'and I am', my_age, 'years old')
+print('My name is', person['name'])
+print('I was born in', person['place_of_birth'])
+print('I am', person['age'], 'years old')
 ```
 ### Changing the contents of our dictionary
 
