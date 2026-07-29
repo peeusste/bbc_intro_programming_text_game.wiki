@@ -40,9 +40,6 @@ person = {
     'age': 33
 }
 
-print( person['name'] )
-print( person['age'] )
-
 print('My name is', person['name'])
 print('I was born in', person['place_of_birth'])
 print('I am', person['age'], 'years old')
