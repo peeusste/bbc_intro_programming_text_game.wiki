@@ -24,10 +24,10 @@ else:
     print('I don\'t know what to do')
 ```
 ## Challenge
-* Ask the user about the weather and their preference for indoor activities
-* Based on those two suggest an activity
-* You can make this as simple or a complicated as you like but be sure to include multiple comparisons
-* HINT: You could start by asking `"Is the weather good today? (yes/no)"` then `"Do you prefer outdoor activities? (yes/no)"`
+* Write some code that asks the user for the temperature
+* Decide whether the temperature is extreme. You can choose your own definition of what counts as extreme 
+* If the temperature is extreme, print "Extreme temperature", otherwise print "Normal temperature" (or use your own wording or offer advice!)
+* Try and use a compound conditional
 
 ## Solution
 <details closed>
