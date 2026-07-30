@@ -27,7 +27,7 @@ else:
 * Write some code that asks the user for the temperature
 * Decide whether the temperature is extreme. You can choose your own definition of what counts as extreme 
 * If the temperature is extreme, print "Extreme temperature", otherwise print "Normal temperature" (or use your own wording or offer advice!)
-* If you have used more than one If or Elif statement, try and use a compound conditional
+* If you have used more than one `if` or `elif` statement, try and use a compound conditional
 
 ## Solution
 <details closed>
