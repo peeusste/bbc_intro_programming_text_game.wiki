@@ -49,7 +49,7 @@ In an `if` statement, the conditions are tested in order. If the first condition
 ![pfnp-if_then](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/cd31a90f-3d46-4a59-8508-928ae963a5af)
 
 ## Loops
-The condition in the `while` condition is tested. If it is not met then the code within the loop is executed. The code will then continue to be executed until the `while` condition is met. This diagram might explain it better:
+The condition in the `while` condition is tested. If it **is met** then the code within the loop is executed. The code will then continue to be executed until the `while` condition is **not met**. This diagram might explain it better:
 
 ![pfnp-loop](https://github.com/peeusste/bbc_intro_programming_text_game/assets/1532766/a531895e-fe32-49e5-8265-6475c91b93f5)
 
