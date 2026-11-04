@@ -46,4 +46,4 @@ We'll use this throughout the course for lessons, examples and challenges.
 
 ## A final note
 
-Don't worry if you're a complete beginner and feel confused at first. The aim is simply to learn some useful programming skills, have a go and enjoy the process. And remember to ask lots of questions!
+Don't worry if you're a complete beginner and feel confused at first. The aim is simply to learn some useful programming skills, have a go and enjoy the process. And remember to ask lots of questions and have some fun!
