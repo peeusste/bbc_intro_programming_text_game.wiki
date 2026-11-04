@@ -1,7 +1,11 @@
 * Introductions
+
 ** What is your level
+
 ** Motivation for wanting to learn as applicable to your job
-** Make sure everyone is well matched for the course.  
+
+** Make sure everyone is well matched for the course.
+
 * Informal friendly
 * Not a python course etc.
 * No AI
