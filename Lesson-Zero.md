@@ -12,4 +12,4 @@
   * minimal non-mandatory homework.
 * Link to wiki - https://github.com/peeusste/bbc_intro_programming_text_game/wiki
 * Accessibility, any specific needs
-* Ask questions, ask questions, ask questions.   Anything missing?
+* Ask questions, ask questions, ask questions.
