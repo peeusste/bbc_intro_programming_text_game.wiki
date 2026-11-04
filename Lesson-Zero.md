@@ -1,5 +1,3 @@
-# Lesson Zero
-
 ## Welcome
 
 Lesson Zero is a chance for us to understand what you'd like to get from the course and make sure it's the right fit for everyone.
