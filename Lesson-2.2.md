@@ -1,6 +1,6 @@
 ## Loops
 
-Loops are a common programming structure that keep repeating statements or code until certain conditions are met
+Loops are a common programming structure that keep repeating statements or code while certain conditions are met
 
 We will be looking at a `while` loop
 
