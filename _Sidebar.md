@@ -1,6 +1,6 @@
 &#9655; [**Home**](https://github.com/peeusste/bbc_intro_programming_text_game/wiki)
 
-
+0.0 [Lesson Zero: introductions](https://github.com/peeusste/bbc_intro_programming_text_game/wiki/Lesson-Zero)
 
 
 
